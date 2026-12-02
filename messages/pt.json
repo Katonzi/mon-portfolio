@@ -1,9 +1,20 @@
 {
   "Common": { "brand": "Meu Portfólio" },
+  "Nav": {
+    "label": "Navegação principal",
+    "open": "Abrir menu",
+    "close": "Fechar menu",
+    "skills": "Competências",
+    "projects": "Projetos",
+    "about": "Sobre",
+    "contact": "Contacto"
+  },
   "LanguageSwitcher": { "label": "Idioma" },
   "Footer": { "rights": "Todos os direitos reservados." },
   "HomePage": {
-    "title": "Bem-vindo",
-    "subtitle": "Portfólio em construção"
+    "title": "Sou desenvolvedor web e crio soluções digitais por medida.",
+    "subtitle": "Sites, aplicações web e ferramentas adaptadas ao seu negócio, da ideia à publicação.",
+    "ctaProjects": "Ver os meus projetos",
+    "ctaContact": "Entrar em contacto"
   }
 }

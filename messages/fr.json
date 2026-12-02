@@ -1,9 +1,20 @@
 {
   "Common": { "brand": "Mon Portfolio" },
+  "Nav": {
+    "label": "Navigation principale",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "skills": "Compétences",
+    "projects": "Réalisations",
+    "about": "À propos",
+    "contact": "Contact"
+  },
   "LanguageSwitcher": { "label": "Langue" },
   "Footer": { "rights": "Tous droits réservés." },
   "HomePage": {
-    "title": "Bienvenue",
-    "subtitle": "Portfolio en cours de construction"
+    "title": "Développeur web, je crée des solutions digitales sur mesure.",
+    "subtitle": "Sites, applications web et outils adaptés à votre activité, de l'idée à la mise en ligne.",
+    "ctaProjects": "Voir mes réalisations",
+    "ctaContact": "Me contacter"
   }
 }

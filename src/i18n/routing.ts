@@ -9,4 +9,4 @@ export const routing = defineRouting({
 
   // Ne pas deviner la langue d'après le navigateur du visiteur
   localeDetection: false,
-});
+});  

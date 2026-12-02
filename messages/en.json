@@ -1,9 +1,20 @@
 {
   "Common": { "brand": "My Portfolio" },
+  "Nav": {
+    "label": "Main navigation",
+    "open": "Open menu",
+    "close": "Close menu",
+    "skills": "Skills",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
   "LanguageSwitcher": { "label": "Language" },
   "Footer": { "rights": "All rights reserved." },
   "HomePage": {
-    "title": "Welcome",
-    "subtitle": "Portfolio under construction"
+    "title": "I'm a web developer building custom digital solutions.",
+    "subtitle": "Websites, web applications and tools tailored to your business, from the first idea to launch.",
+    "ctaProjects": "See my work",
+    "ctaContact": "Get in touch"
   }
 }

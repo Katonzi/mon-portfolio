@@ -28,7 +28,7 @@ export default function LanguageSwitcher() {
       value={locale}
       onChange={handleChange}
       aria-label={t("label")}
-      className="rounded border border-gray-300 bg-transparent px-2 py-1 text-sm"
+      className="rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink"
     >
       {routing.locales.map((code) => (
         <option key={code} value={code}>
