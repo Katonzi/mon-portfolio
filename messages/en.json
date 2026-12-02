@@ -1,0 +1,9 @@
+{
+  "Common": { "brand": "My Portfolio" },
+  "LanguageSwitcher": { "label": "Language" },
+  "Footer": { "rights": "All rights reserved." },
+  "HomePage": {
+    "title": "Welcome",
+    "subtitle": "Portfolio under construction"
+  }
+}
