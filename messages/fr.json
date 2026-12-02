@@ -34,5 +34,11 @@
         "description": "Versionnage du code, déploiement et maintenance, pour que votre site reste fiable dans le temps."
       }
     }
+  },
+  "AboutPage": {
+    "title": "À propos",
+    "p1": "Je suis développeur web. Je conçois et réalise des sites et des applications sur mesure, avec un souci constant de clarté, de performance et de simplicité d'usage.",
+    "p2": "Mon approche : comprendre d'abord votre besoin, proposer une solution adaptée, puis la construire de façon à ce qu'elle puisse évoluer avec votre activité.",
+    "p3": "Un projet en tête ? Parlons-en."
   }
 }

@@ -34,5 +34,11 @@
         "description": "Controlo de versões, publicação e manutenção, para que o seu site se mantenha fiável ao longo do tempo."
       }
     }
+  },
+  "AboutPage": {
+    "title": "Sobre",
+    "p1": "Sou desenvolvedor web. Desenho e construo sites e aplicações por medida, com atenção constante à clareza, ao desempenho e à facilidade de utilização.",
+    "p2": "A minha abordagem: perceber primeiro a sua necessidade, propor uma solução adequada e construí-la para que possa crescer com o seu negócio.",
+    "p3": "Tem um projeto em mente? Vamos conversar."
   }
 }

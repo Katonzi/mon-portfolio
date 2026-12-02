@@ -34,5 +34,11 @@
         "description": "Version control, deployment and maintenance, so your site stays reliable over time."
       }
     }
+  },
+  "AboutPage": {
+    "title": "About",
+    "p1": "I'm a web developer. I design and build custom websites and applications, with constant attention to clarity, performance and ease of use.",
+    "p2": "My approach: understand your needs first, propose a fitting solution, then build it so it can grow with your business.",
+    "p3": "Have a project in mind? Let's talk."
   }
 }
