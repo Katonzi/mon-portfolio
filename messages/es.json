@@ -40,5 +40,19 @@
     "p1": "Soy desarrollador web. Diseño y construyo sitios y aplicaciones a medida, con una atención constante a la claridad, el rendimiento y la facilidad de uso.",
     "p2": "Mi enfoque: entender primero su necesidad, proponer una solución adecuada y construirla para que pueda crecer con su negocio.",
     "p3": "¿Tiene un proyecto en mente? Hablemos."
+  },
+    "ProjectsPage": {
+    "title": "Proyectos",
+    "intro": "Una selección de trabajos, de la idea a la publicación.",
+    "items": {
+      "exemple-un": {
+        "title": "Sitio web para una empresa local",
+        "summary": "Un sitio rápido y multilingüe que presenta los servicios de una pequeña empresa y recibe solicitudes de contacto."
+      },
+      "exemple-deux": {
+        "title": "Aplicación de gestión de tareas",
+        "summary": "Una aplicación web para organizar tareas en equipo, con cuentas de usuario y seguimiento del progreso."
+      }
+    }
   }
 }

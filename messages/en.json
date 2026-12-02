@@ -40,5 +40,20 @@
     "p1": "I'm a web developer. I design and build custom websites and applications, with constant attention to clarity, performance and ease of use.",
     "p2": "My approach: understand your needs first, propose a fitting solution, then build it so it can grow with your business.",
     "p3": "Have a project in mind? Let's talk."
+  },
+    "ProjectsPage": {
+    "title": "Projects",
+    "intro": "A selection of work, from the first idea to launch.",
+    "items": {
+      "exemple-un": {
+        "title": "Website for a local business",
+        "summary": "A fast, multilingual site presenting a small company's services and collecting contact requests."
+      },
+      "exemple-deux": {
+        "title": "Task management application",
+        "summary": "A web application to organise team tasks, with user accounts and progress tracking."
+      }
+    }
   }
+
 }
