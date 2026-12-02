@@ -16,5 +16,23 @@
     "subtitle": "Websites, web applications and tools tailored to your business, from the first idea to launch.",
     "ctaProjects": "See my work",
     "ctaContact": "Get in touch"
+  },
+  "SkillsPage": {
+    "title": "Skills",
+    "intro": "The technologies and know-how I put to work on your projects.",
+    "groups": {
+      "frontend": {
+        "title": "Web interfaces",
+        "description": "Modern, fast interfaces that adapt to every screen, from phones to desktops."
+      },
+      "backend": {
+        "title": "Logic and data",
+        "description": "What happens behind the scenes: data processing, APIs and databases."
+      },
+      "tools": {
+        "title": "Tools and deployment",
+        "description": "Version control, deployment and maintenance, so your site stays reliable over time."
+      }
+    }
   }
 }

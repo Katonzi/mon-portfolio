@@ -16,5 +16,23 @@
     "subtitle": "Sites, aplicações web e ferramentas adaptadas ao seu negócio, da ideia à publicação.",
     "ctaProjects": "Ver os meus projetos",
     "ctaContact": "Entrar em contacto"
+  },
+  "SkillsPage": {
+    "title": "Competências",
+    "intro": "As tecnologias e o know-how que coloco ao serviço dos seus projetos.",
+    "groups": {
+      "frontend": {
+        "title": "Interfaces web",
+        "description": "Interfaces modernas e rápidas, adaptadas a todos os ecrãs, do telemóvel ao computador."
+      },
+      "backend": {
+        "title": "Lógica e dados",
+        "description": "O que acontece nos bastidores: tratamento de dados, APIs e bases de dados."
+      },
+      "tools": {
+        "title": "Ferramentas e publicação",
+        "description": "Controlo de versões, publicação e manutenção, para que o seu site se mantenha fiável ao longo do tempo."
+      }
+    }
   }
 }

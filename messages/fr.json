@@ -16,5 +16,23 @@
     "subtitle": "Sites, applications web et outils adaptés à votre activité, de l'idée à la mise en ligne.",
     "ctaProjects": "Voir mes réalisations",
     "ctaContact": "Me contacter"
+  },
+  "SkillsPage": {
+    "title": "Compétences",
+    "intro": "Les technologies et les savoir-faire que je mets au service de vos projets.",
+    "groups": {
+      "frontend": {
+        "title": "Interfaces web",
+        "description": "Des interfaces modernes, rapides et adaptées à tous les écrans, du mobile à l'ordinateur."
+      },
+      "backend": {
+        "title": "Logique et données",
+        "description": "Le fonctionnement en coulisses : traitement des données, API et bases de données."
+      },
+      "tools": {
+        "title": "Outils et mise en ligne",
+        "description": "Versionnage du code, déploiement et maintenance, pour que votre site reste fiable dans le temps."
+      }
+    }
   }
 }
