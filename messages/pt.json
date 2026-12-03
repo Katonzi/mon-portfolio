@@ -54,5 +54,13 @@
         "summary": "Uma aplicação web para organizar tarefas em equipa, com contas de utilizador e acompanhamento do progresso."
       }
     }
+  },
+    "ProjectDetail": {
+    "back": "Voltar aos projetos",
+    "technologies": "Tecnologias",
+    "descriptions": {
+      "exemple-un": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real.",
+      "exemple-deux": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real."
+    }
   }
 }

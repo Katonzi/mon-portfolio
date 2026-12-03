@@ -54,5 +54,13 @@
         "summary": "Une application web pour organiser les tâches d'une équipe, avec comptes utilisateurs et suivi de l'avancement."
       }
     }
+  },
+    "ProjectDetail": {
+    "back": "Retour aux réalisations",
+    "technologies": "Technologies",
+    "descriptions": {
+      "exemple-un": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet.",
+      "exemple-deux": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet."
+    }
   }
 }

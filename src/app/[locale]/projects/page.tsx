@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import PageIntro from "@/components/PageIntro";
 import { projects } from "@/data/projects";
+import { Link } from "@/i18n/navigation";
 
 export default async function ProjectsPage({
   params,
@@ -25,8 +26,13 @@ export default async function ProjectsPage({
             <p className="text-muted">{project.year}</p>
 
             <div className="md:col-span-3">
-              <h2 className="text-2xl font-semibold">
-                {t(`items.${project.slug}.title`)}
+                            <h2 className="text-2xl font-semibold">
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="transition-colors hover:text-cobalt"
+                >
+                  {t(`items.${project.slug}.title`)}
+                </Link>
               </h2>
               <p className="mt-3 max-w-prose text-muted">
                 {t(`items.${project.slug}.summary`)}

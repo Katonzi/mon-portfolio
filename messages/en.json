@@ -54,6 +54,14 @@
         "summary": "A web application to organise team tasks, with user accounts and progress tracking."
       }
     }
+  },
+    "ProjectDetail": {
+    "back": "Back to projects",
+    "technologies": "Technologies",
+    "descriptions": {
+      "exemple-un": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up.",
+      "exemple-deux": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up."
+    }
   }
 
 }

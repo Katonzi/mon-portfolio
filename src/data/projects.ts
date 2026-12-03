@@ -12,6 +12,6 @@ export const projects = [
   {
     slug: "exemple-deux",
     year: 2025,
-    technologies: ["React", "Python"],
+    technologies: ["React", "Python", "Node js"],
   },
 ] as const;
