@@ -8,6 +8,7 @@
   --color-muted: #526074;
   --color-line: #d5dce5;
   --color-cobalt: #2447d1;
+  --color-marine: #0c1f5c; /* le bleu profond des bandes pleine largeur */
 }
 
 /* Nos polices (chargées dans layout.tsx) */
@@ -24,9 +25,13 @@
 
   body {
     @apply bg-paper font-sans text-ink antialiased;
+    /* Évite un défilement horizontal causé par les bandes pleine largeur */
+    overflow-x: clip;
   }
 
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     @apply font-display tracking-tight;
   }
 
@@ -34,6 +39,22 @@
   :focus-visible {
     outline: 2px solid var(--color-cobalt);
     outline-offset: 3px;
+  }
+}
+
+/* Nos propres composants de style */
+@layer components {
+  /* Un bloc qui sort du conteneur centré pour occuper toute la largeur de l'écran */
+  .full-bleed {
+    margin-inline: calc(50% - 50vw);
+  }
+
+  /* Quadrillage discret, façon plan technique, pour les fonds bleus */
+  .hero-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
   }
 }
 

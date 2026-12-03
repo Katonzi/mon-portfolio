@@ -32,7 +32,7 @@ export default function Header() {
         {/* Navigation pour écrans moyens et grands */}
         <nav
           aria-label={t("label")}
-          className="hidden items-center gap-8 md:flex"
+          className="hidden items-center gap-6 lg:flex lg:gap-8"
         >
           {navItems.map((item) => (
             <Link

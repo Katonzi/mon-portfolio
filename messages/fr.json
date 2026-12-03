@@ -7,7 +7,8 @@
     "skills": "Compétences",
     "projects": "Réalisations",
     "about": "À propos",
-    "contact": "Contact"
+    "contact": "Contact",
+    "home": "Accueil"
   },
   "LanguageSwitcher": { "label": "Langue" },
   "Footer": { "rights": "Tous droits réservés." },
