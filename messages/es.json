@@ -62,5 +62,78 @@
       "exemple-un": "Descripción detallada del proyecto: la necesidad inicial, la solución aportada y el resultado obtenido. Este texto es provisional y será sustituido por la presentación de un proyecto real.",
       "exemple-deux": "Descripción detallada del proyecto: la necesidad inicial, la solución aportada y el resultado obtenido. Este texto es provisional y será sustituido por la presentación de un proyecto real."
     }
+  },
+    "ContactPage": {
+    "title": "Contact",
+    "intro": "Tell me about your project and I'll get back to you as soon as possible.",
+    "fields": {
+      "name": "Name",
+      "email": "Email address",
+      "message": "Message"
+    },
+    "form": {
+      "send": "Send message",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "message": "Your message must be at least 10 characters long."
+    },
+    "success": {
+      "title": "Message sent",
+      "text": "Thank you for your message. I'll get back to you shortly."
+    }
+  },
+    "ContactPage": {
+    "title": "Contacto",
+    "intro": "Cuénteme su proyecto y le responderé lo antes posible.",
+    "fields": {
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "message": "Mensaje"
+    },
+    "form": {
+      "send": "Enviar mensaje",
+      "sending": "Enviando…"
+    },
+    "errors": {
+      "name": "Indique su nombre.",
+      "email": "Introduzca un correo electrónico válido.",
+      "message": "Su mensaje debe tener al menos 10 caracteres."
+    },
+    "success": {
+      "title": "Mensaje enviado",
+      "text": "Gracias por su mensaje. Le responderé en breve."
+    }
+  },
+    "HomeSections": {
+    "photoAlt": "Foto de presentación",
+    "services": {
+      "title": "Lo que hago",
+      "items": {
+        "websites": {
+          "title": "Sitios web",
+          "text": "Un sitio claro y rápido que presenta su actividad e inspira confianza desde la primera visita."
+        },
+        "apps": {
+          "title": "Aplicaciones web",
+          "text": "Herramientas a medida: cuentas de usuario, paneles de control, gestión de datos, adaptadas a sus necesidades."
+        },
+        "care": {
+          "title": "Evolución y mantenimiento",
+          "text": "Actualizaciones, correcciones y nuevas funciones, para que su sitio siga siendo fiable y siga creciendo."
+        }
+      }
+    },
+    "featured": {
+      "title": "Proyectos recientes",
+      "all": "Ver todos los proyectos"
+    },
+    "cta": {
+      "title": "¿Tiene un proyecto en mente?",
+      "text": "Cuénteme lo que necesita y buscaremos juntos la mejor manera de resolverlo.",
+      "button": "Contactar"
+    }
   }
 }

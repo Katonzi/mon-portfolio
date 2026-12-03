@@ -62,6 +62,57 @@
       "exemple-un": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up.",
       "exemple-deux": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up."
     }
+  },
+    "ContactPage": {
+    "title": "Contact",
+    "intro": "Tell me about your project and I'll get back to you as soon as possible.",
+    "fields": {
+      "name": "Name",
+      "email": "Email address",
+      "message": "Message"
+    },
+    "form": {
+      "send": "Send message",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "message": "Your message must be at least 10 characters long."
+    },
+    "success": {
+      "title": "Message sent",
+      "text": "Thank you for your message. I'll get back to you shortly."
+    }
+  },
+    "HomeSections": {
+    "photoAlt": "Presentation photo",
+    "services": {
+      "title": "What I do",
+      "items": {
+        "websites": {
+          "title": "Websites",
+          "text": "A clear, fast website that presents your business and builds trust from the first visit."
+        },
+        "apps": {
+          "title": "Web applications",
+          "text": "Custom tools: user accounts, dashboards, data management, shaped around your needs."
+        },
+        "care": {
+          "title": "Updates and maintenance",
+          "text": "Updates, fixes and new features, so your site stays reliable and keeps growing."
+        }
+      }
+    },
+    "featured": {
+      "title": "Recent work",
+      "all": "See all projects"
+    },
+    "cta": {
+      "title": "Have a project in mind?",
+      "text": "Describe what you need and we'll find the best way to deliver it.",
+      "button": "Get in touch"
+    }
   }
 
 }

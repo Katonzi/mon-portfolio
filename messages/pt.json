@@ -62,5 +62,56 @@
       "exemple-un": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real.",
       "exemple-deux": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real."
     }
+  },
+    "ContactPage": {
+    "title": "Contacto",
+    "intro": "Fale-me do seu projeto: respondo-lhe assim que possível.",
+    "fields": {
+      "name": "Nome",
+      "email": "Endereço de e-mail",
+      "message": "Mensagem"
+    },
+    "form": {
+      "send": "Enviar mensagem",
+      "sending": "A enviar…"
+    },
+    "errors": {
+      "name": "Indique o seu nome.",
+      "email": "Introduza um endereço de e-mail válido.",
+      "message": "A sua mensagem deve ter pelo menos 10 caracteres."
+    },
+    "success": {
+      "title": "Mensagem enviada",
+      "text": "Obrigado pela sua mensagem. Respondo-lhe em breve."
+    }
+  },
+    "HomeSections": {
+    "photoAlt": "Fotografia de apresentação",
+    "services": {
+      "title": "O que faço",
+      "items": {
+        "websites": {
+          "title": "Sites institucionais",
+          "text": "Um site claro e rápido que apresenta a sua atividade e inspira confiança desde a primeira visita."
+        },
+        "apps": {
+          "title": "Aplicações web",
+          "text": "Ferramentas por medida: contas de utilizador, painéis de controlo, gestão de dados, adaptadas às suas necessidades."
+        },
+        "care": {
+          "title": "Evolução e manutenção",
+          "text": "Atualizações, correções e novas funcionalidades, para que o seu site se mantenha fiável e continue a crescer."
+        }
+      }
+    },
+    "featured": {
+      "title": "Projetos recentes",
+      "all": "Ver todos os projetos"
+    },
+    "cta": {
+      "title": "Tem um projeto em mente?",
+      "text": "Descreva-me a sua necessidade: vamos encontrar juntos a melhor forma de a satisfazer.",
+      "button": "Entrar em contacto"
+    }
   }
 }

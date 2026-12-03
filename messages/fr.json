@@ -62,5 +62,57 @@
       "exemple-un": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet.",
       "exemple-deux": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet."
     }
+  },
+    "ContactPage": {
+    "title": "Contact",
+    "intro": "Parlez-moi de votre projet : je vous réponds dès que possible.",
+    "fields": {
+      "name": "Nom",
+      "email": "Adresse e-mail",
+      "message": "Message"
+    },
+    "form": {
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours…"
+    },
+    "errors": {
+      "name": "Veuillez indiquer votre nom.",
+      "email": "Veuillez saisir une adresse e-mail valide.",
+      "message": "Votre message doit contenir au moins 10 caractères."
+    },
+    "success": {
+      "title": "Message envoyé",
+      "text": "Merci pour votre message. Je reviens vers vous très vite."
+    }
+  },
+    "HomeSections": {
+    "photoAlt": "Photo de présentation",
+    "services": {
+      "title": "Ce que je fais",
+      "items": {
+        "websites": {
+          "title": "Sites vitrines",
+          "text": "Un site clair et rapide qui présente votre activité et inspire confiance dès la première visite."
+        },
+        "apps": {
+          "title": "Applications web",
+          "text": "Des outils sur mesure : comptes utilisateurs, tableaux de bord, gestion de données, adaptés à vos besoins."
+        },
+        "care": {
+          "title": "Évolution et maintenance",
+          "text": "Mises à jour, corrections et nouvelles fonctionnalités, pour que votre site reste fiable et continue de grandir."
+        }
+      }
+    },
+    "featured": {
+      "title": "Réalisations récentes",
+      "all": "Voir toutes les réalisations"
+    },
+    "cta": {
+      "title": "Un projet en tête ?",
+      "text": "Décrivez-moi votre besoin : nous verrons ensemble la meilleure façon d'y répondre.",
+      "button": "Me contacter"
+    }
   }
+  
 }
