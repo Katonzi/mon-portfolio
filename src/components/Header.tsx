@@ -29,7 +29,7 @@ export default function Header() {
           {common("brand")}
         </Link>
 
-        {/* Navigation pour écrans moyens et grands */}
+        {/* Navigation complète : cachée par défaut, visible à partir de 1024 px */}
         <nav
           aria-label={t("label")}
           className="hidden items-center gap-6 lg:flex lg:gap-8"
@@ -46,14 +46,14 @@ export default function Header() {
           <LanguageSwitcher />
         </nav>
 
-        {/* Bouton du menu, visible uniquement sur petit écran */}
+        {/* Bouton du menu : visible par défaut, caché à partir de 1024 px */}
         <button
           type="button"
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? t("close") : t("open")}
-          className="-mr-2 inline-flex h-10 w-10 items-center justify-center rounded-md md:hidden"
+          className="-mr-2 inline-flex h-10 w-10 items-center justify-center rounded-md lg:hidden"
         >
           <span aria-hidden="true" className="text-2xl leading-none">
             {open ? "✕" : "☰"}
@@ -61,12 +61,12 @@ export default function Header() {
         </button>
       </div>
 
-      {/* Menu mobile, affiché seulement s'il est ouvert */}
+      {/* Menu déroulant : affiché seulement s'il est ouvert, et jamais à partir de 1024 px */}
       {open && (
         <nav
           id="mobile-menu"
           aria-label={t("label")}
-          className="border-t border-line px-5 pb-6 pt-2 sm:px-8 md:hidden"
+          className="border-t border-line px-5 pb-6 pt-2 sm:px-8 lg:hidden"
         >
           <ul>
             {navItems.map((item) => (

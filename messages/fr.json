@@ -38,6 +38,7 @@
   },
   "AboutPage": {
     "title": "À propos",
+    "p0":"Je m'appelle Denis Katonzi. Passionné d’informatique, je suis développeur. j'ai une compétence et une connaissance avancée dans la technologie web. Je rêve de marquer le monde numérique en créant des solutions innovantes pour le Congo et le monde. Je suis actuellement à la recherche d'opportunités de collaboration. Mon objectif est de créer tout type de solution numéique en développement informatique.",
     "p1": "Je suis développeur web. Je conçois et réalise des sites et des applications sur mesure, avec un souci constant de clarté, de performance et de simplicité d'usage.",
     "p2": "Mon approche : comprendre d'abord votre besoin, proposer une solution adaptée, puis la construire de façon à ce qu'elle puisse évoluer avec votre activité.",
     "p3": "Un projet en tête ? Parlons-en."
@@ -96,8 +97,8 @@
           "text": "Un site clair et rapide qui présente votre activité et inspire confiance dès la première visite."
         },
         "apps": {
-          "title": "Applications web",
-          "text": "Des outils sur mesure : comptes utilisateurs, tableaux de bord, gestion de données, adaptés à vos besoins."
+          "title": "Applications",
+          "text": "Des application de gestion, que ce soit des applications mobiles, Desktop ou Web. Avec une réalisation propre et professionnelle."
         },
         "care": {
           "title": "Évolution et maintenance",
