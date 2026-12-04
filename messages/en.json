@@ -11,7 +11,12 @@
     "home": "Home"
   },
   "LanguageSwitcher": { "label": "Language" },
-  "Footer": { "rights": "All rights reserved." },
+    "Footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Web developer: custom websites and applications.",
+    "navigation": "Navigation",
+    "social": "Social"
+  },
   "HomePage": {
     "title": "I'm a web developer building custom digital solutions.",
     "subtitle": "Websites, web applications and tools tailored to your business, from the first idea to launch.",

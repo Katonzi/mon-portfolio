@@ -11,7 +11,12 @@
      "home": "Início"
   },
   "LanguageSwitcher": { "label": "Idioma" },
-  "Footer": { "rights": "Todos os direitos reservados." },
+    "Footer": {
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Desenvolvedor web: sites e aplicações por medida.",
+    "navigation": "Navegação",
+    "social": "Redes"
+  },
   "HomePage": {
     "title": "Sou desenvolvedor web e crio soluções digitais por medida.",
     "subtitle": "Sites, aplicações web e ferramentas adaptadas ao seu negócio, da ideia à publicação.",
