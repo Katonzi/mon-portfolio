@@ -1,5 +1,11 @@
 {
   "Common": { "brand": "Meu Portfólio" },
+  "IntroScreen": {
+    "name": "Denis Katonzi",
+    "role": "Criador de soluções digitais e desenvolvedor",
+    "portraitAlt": "Retrato de Denis Katonzi",
+    "computerAlt": "Computador com código no ecrã"
+  },
   "Nav": {
     "label": "Navegação principal",
     "open": "Abrir menu",
@@ -26,6 +32,7 @@
   "SkillsPage": {
     "title": "Competências",
     "intro": "As tecnologias e o know-how que coloco ao serviço dos seus projetos.",
+    "view": "Ver projeto",
     "images": {
       "python": {
         "label": "Programação em Python",
@@ -61,6 +68,7 @@
   },
   "AboutPage": {
     "title": "Sobre",
+    "p0": "Chamo-me Denis Katonzi. Sou apaixonado por informática e sou desenvolvedor. Tenho competências e conhecimentos avançados em tecnologias web. Sonho em deixar a minha marca no mundo digital, criando soluções inovadoras para o Congo e para o mundo. Estou atualmente à procura de oportunidades de colaboração. O meu objetivo é criar todo o tipo de soluções digitais através do desenvolvimento de software.",
     "p1": "Sou desenvolvedor web. Desenho e construo sites e aplicações por medida, com atenção constante à clareza, ao desempenho e à facilidade de utilização.",
     "p2": "A minha abordagem: perceber primeiro a sua necessidade, propor uma solução adequada e construí-la para que possa crescer com o seu negócio.",
     "p3": "Tem um projeto em mente? Vamos conversar."
@@ -81,6 +89,7 @@
   },
     "ProjectDetail": {
     "back": "Voltar aos projetos",
+      "imageAlt": "Pré-visualização do projeto: {title}",
     "technologies": "Tecnologias",
     "descriptions": {
       "exemple-un": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real.",

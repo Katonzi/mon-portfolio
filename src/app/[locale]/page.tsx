@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import HeroBackground from "@/components/HeroBackground";
+import IntroScreen from "@/components/IntroScreen";
 import { projects } from "@/data/projects";
 import { services } from "@/data/services";
 
@@ -18,6 +19,8 @@ export default async function HomePage({
 
   return (
     <>
+      <IntroScreen />
+
       {/* 1. Bannière : pleine largeur, fond bleu */}
       <section className="full-bleed relative isolate overflow-hidden bg-marine text-white">
         <HeroBackground />

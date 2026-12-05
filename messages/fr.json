@@ -1,5 +1,11 @@
 {
   "Common": { "brand": "Mon Portfolio" },
+  "IntroScreen": {
+    "name": "Denis Katonzi",
+    "role": "Créateur de solutions numériques et développeur",
+    "portraitAlt": "Portrait de Denis Katonzi",
+    "computerAlt": "Ordinateur affichant du code"
+  },
   "Nav": {
     "label": "Navigation principale",
     "open": "Ouvrir le menu",
@@ -26,6 +32,7 @@
   "SkillsPage": {
     "title": "Compétences",
     "intro": "Les technologies et les savoir-faire que je mets au service de vos projets.",
+    "view": "Voir le projet",
     "images": {
       "python": {
         "label": "Programmation Python",
@@ -82,6 +89,7 @@
   },
     "ProjectDetail": {
     "back": "Retour aux réalisations",
+    "imageAlt": "Aperçu du projet : {title}",
     "technologies": "Technologies",
     "descriptions": {
       "exemple-un": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet.",

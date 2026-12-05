@@ -70,13 +70,40 @@ for (const locale of locales) {
 }
 const loaded = locales.filter((locale) => messages[locale]);
 
-// Un texte présent dans une langue doit l'être dans toutes, et ne pas être vide
-const allKeys = new Set(loaded.flatMap((locale) => Object.keys(messages[locale])));
+// Le français définit la structure attendue pour toutes les langues
+const referenceLocale = locales.includes("fr") ? "fr" : locales[0];
+const referenceMessages = messages[referenceLocale];
+if (!referenceMessages) {
+  errors.add(`messages/${referenceLocale}.json : référence des traductions indisponible`);
+}
+
+const allKeys = new Set(
+  referenceMessages
+    ? Object.keys(referenceMessages)
+    : loaded.flatMap((locale) => Object.keys(messages[locale]))
+);
+
 for (const locale of loaded) {
+  const localeKeys = new Set(Object.keys(messages[locale]));
+
   for (const key of allKeys) {
     if (!(key in messages[locale])) {
       errors.add(`messages/${locale}.json : texte manquant "${key}"`);
-    } else if (String(messages[locale][key]).trim() === "") {
+    }
+  }
+
+  if (referenceMessages) {
+    for (const key of localeKeys) {
+      if (!allKeys.has(key)) {
+        errors.add(
+          `messages/${locale}.json : texte inattendu "${key}" (absent de la référence française)`
+        );
+      }
+    }
+  }
+
+  for (const key of localeKeys) {
+    if (String(messages[locale][key]).trim() === "") {
       errors.add(`messages/${locale}.json : texte vide "${key}"`);
     }
   }

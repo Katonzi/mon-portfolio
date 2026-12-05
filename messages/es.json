@@ -1,5 +1,11 @@
 {
   "Common": { "brand": "Mi Portafolio" },
+  "IntroScreen": {
+    "name": "Denis Katonzi",
+    "role": "Creador de soluciones digitales y desarrollador",
+    "portraitAlt": "Retrato de Denis Katonzi",
+    "computerAlt": "Ordenador con código en pantalla"
+  },
   "Nav": {
     "label": "Navegación principal",
     "open": "Abrir menú",
@@ -26,6 +32,7 @@
   "SkillsPage": {
     "title": "Competencias",
     "intro": "Las tecnologías y los conocimientos que pongo al servicio de sus proyectos.",
+    "view": "Ver proyecto",
     "images": {
       "python": {
         "label": "Programación en Python",
@@ -61,6 +68,7 @@
   },
   "AboutPage": {
     "title": "Sobre mí",
+    "p0": "Me llamo Denis Katonzi. Me apasiona la informática y soy desarrollador. Tengo conocimientos y habilidades avanzados en tecnologías web. Sueño con dejar mi huella en el mundo digital creando soluciones innovadoras para el Congo y el mundo. Actualmente busco oportunidades de colaboración. Mi objetivo es crear todo tipo de soluciones digitales mediante el desarrollo de software.",
     "p1": "Soy desarrollador web. Diseño y construyo sitios y aplicaciones a medida, con una atención constante a la claridad, el rendimiento y la facilidad de uso.",
     "p2": "Mi enfoque: entender primero su necesidad, proponer una solución adecuada y construirla para que pueda crecer con su negocio.",
     "p3": "¿Tiene un proyecto en mente? Hablemos."
@@ -81,32 +89,11 @@
   },
     "ProjectDetail": {
     "back": "Volver a los proyectos",
+      "imageAlt": "Vista previa del proyecto: {title}",
     "technologies": "Tecnologías",
     "descriptions": {
       "exemple-un": "Descripción detallada del proyecto: la necesidad inicial, la solución aportada y el resultado obtenido. Este texto es provisional y será sustituido por la presentación de un proyecto real.",
       "exemple-deux": "Descripción detallada del proyecto: la necesidad inicial, la solución aportada y el resultado obtenido. Este texto es provisional y será sustituido por la presentación de un proyecto real."
-    }
-  },
-    "ContactPage": {
-    "title": "Contact",
-    "intro": "Tell me about your project and I'll get back to you as soon as possible.",
-    "fields": {
-      "name": "Name",
-      "email": "Email address",
-      "message": "Message"
-    },
-    "form": {
-      "send": "Send message",
-      "sending": "Sending…"
-    },
-    "errors": {
-      "name": "Please enter your name.",
-      "email": "Please enter a valid email address.",
-      "message": "Your message must be at least 10 characters long."
-    },
-    "success": {
-      "title": "Message sent",
-      "text": "Thank you for your message. I'll get back to you shortly."
     }
   },
     "ContactPage": {

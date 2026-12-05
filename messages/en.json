@@ -1,5 +1,11 @@
 {
   "Common": { "brand": "My Portfolio" },
+  "IntroScreen": {
+    "name": "Denis Katonzi",
+    "role": "Digital solutions creator and developer",
+    "portraitAlt": "Portrait of Denis Katonzi",
+    "computerAlt": "Computer displaying code"
+  },
   "Nav": {
     "label": "Main navigation",
     "open": "Open menu",
@@ -26,6 +32,7 @@
   "SkillsPage": {
     "title": "Skills",
     "intro": "The technologies and know-how I put to work on your projects.",
+    "view": "View project",
     "images": {
       "python": {
         "label": "Python programming",
@@ -61,6 +68,7 @@
   },
   "AboutPage": {
     "title": "About",
+    "p0": "My name is Denis Katonzi. I am passionate about computing and work as a developer. I have advanced skills and knowledge in web technologies. I dream of making my mark on the digital world by creating innovative solutions for Congo and beyond. I am currently looking for collaboration opportunities. My goal is to create all kinds of digital solutions through software development.",
     "p1": "I'm a web developer. I design and build custom websites and applications, with constant attention to clarity, performance and ease of use.",
     "p2": "My approach: understand your needs first, propose a fitting solution, then build it so it can grow with your business.",
     "p3": "Have a project in mind? Let's talk."
@@ -81,6 +89,7 @@
   },
     "ProjectDetail": {
     "back": "Back to projects",
+      "imageAlt": "Project preview: {title}",
     "technologies": "Technologies",
     "descriptions": {
       "exemple-un": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up.",

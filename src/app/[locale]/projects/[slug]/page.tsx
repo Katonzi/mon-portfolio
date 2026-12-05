@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -27,44 +28,62 @@ export default async function ProjectPage({
 
   const tList = await getTranslations("ProjectsPage");
   const t = await getTranslations("ProjectDetail");
+  const title = tList(`items.${project.slug}.title`);
+  const summary = tList(`items.${project.slug}.summary`);
 
   return (
-    <article className="py-12 sm:py-16 lg:py-20">
+    <article className="py-10 sm:py-14 lg:py-20">
       <Link
         href="/projects"
-        className="text-sm text-muted transition-colors hover:text-cobalt"
+        className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-cobalt focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cobalt"
       >
         <span aria-hidden="true">←</span> {t("back")}
       </Link>
 
-      <p className="mt-8 text-muted">{project.year}</p>
-      <h1 className="mt-2 max-w-3xl text-4xl font-semibold leading-tight sm:text-5xl">
-        {tList(`items.${project.slug}.title`)}
-      </h1>
-      <p className="mt-5 max-w-2xl text-lg text-muted">
-        {tList(`items.${project.slug}.summary`)}
-      </p>
+      <header className="mt-8">
+        <p className="text-sm font-medium text-muted">{project.year}</p>
+        <h1 className="mt-3 max-w-4xl text-3xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+          {title}
+        </h1>
+        <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
+          {summary}
+        </p>
+      </header>
 
-      <div className="mt-12 grid gap-8 border-t border-line pt-8 md:grid-cols-3">
-        <div className="md:col-span-2">
-          <p className="max-w-prose text-lg leading-relaxed">
+      {project.image && (
+        <figure className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-surface shadow-sm sm:mt-10 sm:rounded-3xl">
+          <Image
+            src={project.image}
+            alt={t("imageAlt", { title })}
+            fill
+            loading="eager"
+            sizes="(min-width: 1152px) 1152px, 100vw"
+            className="object-cover"
+          />
+        </figure>
+      )}
+
+      <div className="mt-10 grid gap-8 border-t border-line pt-8 sm:mt-12 sm:pt-10 lg:grid-cols-[minmax(0,1.8fr)_minmax(16rem,1fr)] lg:gap-12">
+        <section>
+          <h2 className="text-xl font-semibold">{title}</h2>
+          <p className="mt-4 max-w-prose text-lg leading-relaxed text-muted">
             {t(`descriptions.${project.slug}`)}
           </p>
-        </div>
+        </section>
 
-        <div>
+        <aside className="h-fit rounded-2xl border border-line bg-surface p-5 sm:p-6">
           <h2 className="text-lg font-semibold">{t("technologies")}</h2>
           <ul className="mt-4 flex flex-wrap gap-2">
             {project.technologies.map((tech) => (
               <li
                 key={tech}
-                className="rounded-md border border-line bg-surface px-3 py-1 text-sm"
+                className="rounded-md border border-line bg-paper px-3 py-1 text-sm"
               >
                 {tech}
               </li>
             ))}
           </ul>
-        </div>
+        </aside>
       </div>
     </article>
   );
