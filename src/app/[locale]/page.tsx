@@ -50,19 +50,37 @@ export default async function HomePage({
 
       {/* 2. Ce que je fais */}
       <section className="py-16 sm:py-24">
-        <h2 className="text-3xl font-semibold sm:text-4xl">
+        <h2 className="max-w-2xl text-3xl font-semibold sm:text-4xl">
           {s("services.title")}
         </h2>
 
-        <ul className="mt-10 grid gap-10 md:grid-cols-3">
-          {services.map((key) => (
-            <li key={key} className="border-t border-ink pt-5">
-              <h3 className="text-xl font-semibold">
+        <ul className="mt-10 grid gap-5 md:grid-cols-3">
+          {services.map((key, index) => (
+            <li
+              key={key}
+              className="group relative isolate overflow-hidden rounded-2xl border border-line bg-surface p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-cobalt/30 hover:shadow-lg sm:p-8"
+            >
+              <span
+                aria-hidden="true"
+                className="absolute right-6 top-3 -z-10 font-display text-7xl font-semibold tracking-tight text-paper transition-colors group-hover:text-cobalt/10"
+              >
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cobalt/10 font-display text-sm font-semibold tracking-widest text-cobalt transition-colors group-hover:bg-cobalt group-hover:text-white">
+                <span aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </div>
+              <h3 className="mt-8 text-xl font-semibold sm:text-2xl">
                 {s(`services.items.${key}.title`)}
               </h3>
-              <p className="mt-3 text-muted">
+              <p className="mt-3 leading-7 text-muted">
                 {s(`services.items.${key}.text`)}
               </p>
+              <div
+                aria-hidden="true"
+                className="mt-8 h-1 w-10 rounded-full bg-cobalt/30 transition-all duration-300 group-hover:w-16 group-hover:bg-cobalt"
+              />
             </li>
           ))}
         </ul>
