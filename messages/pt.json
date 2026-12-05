@@ -119,5 +119,27 @@
       "text": "Descreva-me a sua necessidade: vamos encontrar juntos a melhor forma de a satisfazer.",
       "button": "Entrar em contacto"
     }
+  },
+    "SkillsProcess": {
+    "title": "A minha forma de trabalhar",
+    "intro": "Um processo simples, para que saiba sempre em que ponto estamos.",
+    "steps": {
+      "understand": {
+        "title": "Compreender",
+        "text": "Definimos em conjunto a sua necessidade, os seus objetivos e as suas restrições antes de escrever uma única linha de código."
+      },
+      "design": {
+        "title": "Conceber",
+        "text": "Proponho uma estrutura e uma maqueta claras, que valida antes da realização."
+      },
+      "build": {
+        "title": "Realizar",
+        "text": "Desenvolvo por etapas, mostrando regularmente o progresso para ajustarmos ao longo do caminho."
+      },
+      "evolve": {
+        "title": "Evoluir",
+        "text": "Publicação, acompanhamento e melhorias: o site continua a crescer com a sua atividade."
+      }
+    }
   }
 }

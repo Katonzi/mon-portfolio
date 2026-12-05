@@ -141,5 +141,27 @@
       "text": "Cuénteme lo que necesita y buscaremos juntos la mejor manera de resolverlo.",
       "button": "Contactar"
     }
+  },
+    "SkillsProcess": {
+    "title": "Mi forma de trabajar",
+    "intro": "Un proceso sencillo, para que siempre sepa en qué punto estamos.",
+    "steps": {
+      "understand": {
+        "title": "Entender",
+        "text": "Definimos juntos su necesidad, sus objetivos y sus restricciones antes de escribir una sola línea de código."
+      },
+      "design": {
+        "title": "Diseñar",
+        "text": "Le propongo una estructura y una maqueta claras, que usted valida antes de la realización."
+      },
+      "build": {
+        "title": "Construir",
+        "text": "Desarrollo por etapas, mostrando el avance con regularidad para ajustar sobre la marcha."
+      },
+      "evolve": {
+        "title": "Evolucionar",
+        "text": "Publicación, seguimiento y mejoras: el sitio sigue creciendo con su actividad."
+      }
+    }
   }
 }

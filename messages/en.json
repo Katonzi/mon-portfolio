@@ -119,6 +119,28 @@
       "text": "Describe what you need and we'll find the best way to deliver it.",
       "button": "Get in touch"
     }
+  },
+    "SkillsProcess": {
+    "title": "How I work",
+    "intro": "A simple process, so you always know where things stand.",
+    "steps": {
+      "understand": {
+        "title": "Understand",
+        "text": "We define your needs, goals and constraints together before a single line of code is written."
+      },
+      "design": {
+        "title": "Design",
+        "text": "I propose a clear structure and mockup for you to approve before development starts."
+      },
+      "build": {
+        "title": "Build",
+        "text": "I develop in stages, showing progress regularly so we can adjust along the way."
+      },
+      "evolve": {
+        "title": "Evolve",
+        "text": "Launch, follow-up and improvements: the site keeps growing with your business."
+      }
+    }
   }
 
 }
