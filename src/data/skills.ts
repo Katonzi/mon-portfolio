@@ -7,7 +7,7 @@ export const skillGroups = [
   },
   {
     key: "backend",
-    technologies: ["Python"],
+    technologies: ["Python", "Node.js", "Express"],
   },
   {
     key: "tools",

@@ -26,6 +26,24 @@
   "SkillsPage": {
     "title": "Skills",
     "intro": "The technologies and know-how I put to work on your projects.",
+    "images": {
+      "python": {
+        "label": "Python programming",
+        "alt": "Computer screen displaying Python code"
+      },
+      "ai": {
+        "label": "Artificial intelligence",
+        "alt": "Circuit board shaped like a brain, illustrating artificial intelligence"
+      },
+      "cloud": {
+        "label": "Cloud computing",
+        "alt": "Server racks in a data center"
+      },
+      "broadcast": {
+        "label": "Digital TV control room",
+        "alt": "Multiview screen in a video production studio"
+      }
+    },
     "groups": {
       "frontend": {
         "title": "Web interfaces",

@@ -26,6 +26,24 @@
   "SkillsPage": {
     "title": "Competências",
     "intro": "As tecnologias e o know-how que coloco ao serviço dos seus projetos.",
+    "images": {
+      "python": {
+        "label": "Programação em Python",
+        "alt": "Ecrã de computador com código Python"
+      },
+      "ai": {
+        "label": "Inteligência artificial",
+        "alt": "Placa de circuitos em forma de cérebro, a ilustrar inteligência artificial"
+      },
+      "cloud": {
+        "label": "Computação em nuvem",
+        "alt": "Bastidores de servidores num centro de dados"
+      },
+      "broadcast": {
+        "label": "Realização de TV digital",
+        "alt": "Ecrã multivista num estúdio de produção de vídeo"
+      }
+    },
     "groups": {
       "frontend": {
         "title": "Interfaces web",

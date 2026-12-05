@@ -26,6 +26,24 @@
   "SkillsPage": {
     "title": "Compétences",
     "intro": "Les technologies et les savoir-faire que je mets au service de vos projets.",
+    "images": {
+      "python": {
+        "label": "Programmation Python",
+        "alt": "Écran affichant du code Python"
+      },
+      "ai": {
+        "label": "Intelligence artificielle",
+        "alt": "Circuit électronique en forme de cerveau, illustrant l'intelligence artificielle"
+      },
+      "cloud": {
+        "label": "Cloud computing",
+        "alt": "Racks de serveurs dans un centre de données"
+      },
+      "broadcast": {
+        "label": "Régie TV numérique",
+        "alt": "Écran multivue dans un studio de production vidéo"
+      }
+    },
     "groups": {
       "frontend": {
         "title": "Interfaces web",

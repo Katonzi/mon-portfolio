@@ -16,6 +16,16 @@
   --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
 }
+/* Nos animations. Pour changer la vitesse de rotation des icônes : "3s". */
+@theme {
+  --animate-spin-slow: spin-slow 3s linear infinite;
+
+  @keyframes spin-slow {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
 
 /* Styles de base appliqués à tout le site */
 @layer base {
