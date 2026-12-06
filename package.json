@@ -10,6 +10,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "libphonenumber-js": "^1.13.18",
     "next": "16.4.6",
     "next-intl": "^4.16.2",
     "react": "19.3.0",

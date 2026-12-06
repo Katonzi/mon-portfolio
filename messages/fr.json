@@ -101,8 +101,15 @@
     "intro": "Parlez-moi de votre projet : je vous réponds dès que possible.",
     "fields": {
       "name": "Nom",
+      "namePlaceholder": "Ex. Denis Katonzi",
       "email": "Adresse e-mail",
-      "message": "Message"
+      "emailPlaceholder": "nom@exemple.com",
+      "country": "Pays",
+      "countryPlaceholder": "Sélectionnez votre pays",
+      "phone": "Numéro de téléphone",
+      "phonePlaceholder": "Ex. 81 234 5678",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez votre projet en quelques mots…"
     },
     "form": {
       "send": "Envoyer le message",
@@ -111,6 +118,8 @@
     "errors": {
       "name": "Veuillez indiquer votre nom.",
       "email": "Veuillez saisir une adresse e-mail valide.",
+      "country": "Veuillez sélectionner un pays valide.",
+      "phone": "Veuillez saisir un numéro de téléphone valide pour ce pays.",
       "message": "Votre message doit contenir au moins 10 caractères."
     },
     "success": {

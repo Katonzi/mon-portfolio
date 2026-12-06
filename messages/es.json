@@ -101,8 +101,15 @@
     "intro": "Cuénteme su proyecto y le responderé lo antes posible.",
     "fields": {
       "name": "Nombre",
+      "namePlaceholder": "Ej.: Denis Katonzi",
       "email": "Correo electrónico",
-      "message": "Mensaje"
+      "emailPlaceholder": "nombre@ejemplo.com",
+      "country": "País",
+      "countryPlaceholder": "Seleccione su país",
+      "phone": "Número de teléfono",
+      "phonePlaceholder": "Ej.: 81 234 5678",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuénteme brevemente su proyecto..."
     },
     "form": {
       "send": "Enviar mensaje",
@@ -111,6 +118,8 @@
     "errors": {
       "name": "Indique su nombre.",
       "email": "Introduzca un correo electrónico válido.",
+      "country": "Seleccione un país válido.",
+      "phone": "Introduzca un número de teléfono válido para este país.",
       "message": "Su mensaje debe tener al menos 10 caracteres."
     },
     "success": {

@@ -1,7 +1,12 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import {
+  getCountries,
+  getCountryCallingCode,
+  type CountryCode,
+} from "libphonenumber-js";
 import { sendMessage, type ContactState, type FieldErrors,} from "@/actions/contact";
 
 const initialState: ContactState = { status: "idle" };
@@ -12,6 +17,15 @@ const inputClass =
 export default function ContactForm() {
   const t = useTranslations("ContactPage");
   const locale = useLocale();
+  const [country, setCountry] = useState<CountryCode | "">("");
+  const countryNames = new Intl.DisplayNames([locale], { type: "region" });
+  const countries = getCountries()
+    .map((code) => ({
+      code,
+      name: countryNames.of(code) ?? code,
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name, locale));
+  const callingCode = country ? `+${getCountryCallingCode(country)}` : "";
 
   // state : le résultat de la dernière action ; formAction : à donner au formulaire ;
   // isPending : vrai pendant l'envoi
@@ -32,7 +46,7 @@ export default function ContactForm() {
   const values =
     state.status === "error"
       ? state.values
-      : { name: "", email: "", message: "" };
+      : { name: "", email: "", phone: "", country: "", message: "" };
 
   return (
     <form action={formAction} noValidate className="space-y-6">
@@ -54,6 +68,7 @@ export default function ContactForm() {
           name="name"
           type="text"
           autoComplete="name"
+          placeholder={t("fields.namePlaceholder")}
           defaultValue={values.name}
           aria-invalid={Boolean(errors.name)}
           aria-describedby={errors.name ? "name-error" : undefined}
@@ -75,6 +90,7 @@ export default function ContactForm() {
           name="email"
           type="email"
           autoComplete="email"
+          placeholder={t("fields.emailPlaceholder")}
           defaultValue={values.email}
           aria-invalid={Boolean(errors.email)}
           aria-describedby={errors.email ? "email-error" : undefined}
@@ -88,6 +104,71 @@ export default function ContactForm() {
       </div>
 
       <div>
+        <label htmlFor="country" className="font-medium">
+          {t("fields.country")}
+        </label>
+        <select
+          id="country"
+          name="country"
+          value={country}
+          onChange={(event) => {
+            if (event.target.value === "") {
+              setCountry("");
+              return;
+            }
+            const selectedCountry = getCountries().find(
+              (code) => code === event.target.value
+            );
+            if (selectedCountry) setCountry(selectedCountry);
+          }}
+          aria-invalid={Boolean(errors.country)}
+          aria-describedby={errors.country ? "country-error" : undefined}
+          className={inputClass}
+        >
+          <option value="" disabled>
+            {t("fields.countryPlaceholder")}
+          </option>
+          {countries.map((option) => (
+            <option key={option.code} value={option.code}>
+              {option.name}
+            </option>
+          ))}
+        </select>
+        {errors.country && (
+          <p id="country-error" className="mt-2 text-sm text-red-700">
+            {errors.country}
+          </p>
+        )}
+      </div>
+
+      <div>
+        <label htmlFor="phone" className="font-medium">
+          {t("fields.phone")}
+        </label>
+        <div className="mt-2 flex">
+          <span className="flex items-center rounded-l-xl border border-r-0 border-line bg-surface px-4 text-base text-muted">
+            {callingCode}
+          </span>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            autoComplete="tel-national"
+            placeholder={t("fields.phonePlaceholder")}
+            defaultValue={values.phone}
+            aria-invalid={Boolean(errors.phone)}
+            aria-describedby={errors.phone ? "phone-error" : undefined}
+            className={`${inputClass} mt-0 rounded-l-none`}
+          />
+        </div>
+        {errors.phone && (
+          <p id="phone-error" className="mt-2 text-sm text-red-700">
+            {errors.phone}
+          </p>
+        )}
+      </div>
+
+      <div>
         <label htmlFor="message" className="font-medium">
           {t("fields.message")}
         </label>
@@ -95,6 +176,7 @@ export default function ContactForm() {
           id="message"
           name="message"
           rows={6}
+          placeholder={t("fields.messagePlaceholder")}
           defaultValue={values.message}
           aria-invalid={Boolean(errors.message)}
           aria-describedby={errors.message ? "message-error" : undefined}

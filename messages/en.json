@@ -101,8 +101,15 @@
     "intro": "Tell me about your project and I'll get back to you as soon as possible.",
     "fields": {
       "name": "Name",
+      "namePlaceholder": "e.g. Denis Katonzi",
       "email": "Email address",
-      "message": "Message"
+      "emailPlaceholder": "name@example.com",
+      "country": "Country",
+      "countryPlaceholder": "Select your country",
+      "phone": "Phone number",
+      "phonePlaceholder": "e.g. 81 234 5678",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project..."
     },
     "form": {
       "send": "Send message",
@@ -111,6 +118,8 @@
     "errors": {
       "name": "Please enter your name.",
       "email": "Please enter a valid email address.",
+      "country": "Please select a valid country.",
+      "phone": "Please enter a valid phone number for this country.",
       "message": "Your message must be at least 10 characters long."
     },
     "success": {
