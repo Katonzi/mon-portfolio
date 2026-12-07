@@ -3,6 +3,7 @@
   "IntroScreen": {
     "name": "Denis Katonzi",
     "role": "Criador de soluções digitais e desenvolvedor",
+    "description": "Transformo as suas ideias em experiências digitais claras e úteis: sites, aplicações e ferramentas adaptadas às suas necessidades. Da conceção à publicação, cada detalhe conta.",
     "portraitAlt": "Retrato de Denis Katonzi",
     "computerAlt": "Computador com código no ecrã"
   },
@@ -71,7 +72,74 @@
     "p0": "Chamo-me Denis Katonzi. Sou apaixonado por informática e sou desenvolvedor. Tenho competências e conhecimentos avançados em tecnologias web. Sonho em deixar a minha marca no mundo digital, criando soluções inovadoras para o Congo e para o mundo. Estou atualmente à procura de oportunidades de colaboração. O meu objetivo é criar todo o tipo de soluções digitais através do desenvolvimento de software.",
     "p1": "Sou desenvolvedor web. Desenho e construo sites e aplicações por medida, com atenção constante à clareza, ao desempenho e à facilidade de utilização.",
     "p2": "A minha abordagem: perceber primeiro a sua necessidade, propor uma solução adequada e construí-la para que possa crescer com o seu negócio.",
-    "p3": "Tem um projeto em mente? Vamos conversar."
+    "p3": "Tem um projeto em mente? Vamos conversar.",
+    "journey": {
+      "title": "Percurso escolar e académico",
+      "intro": "Escolha uma secção para conhecer as etapas do meu percurso.",
+      "openHint": "Clique para ver os detalhes",
+      "sections": {
+        "school": {
+          "title": "Percurso escolar",
+          "entries": {
+            "primary": {
+              "period": "Ensino primário",
+              "institution": "EP Kipata-Katika",
+              "details": "Estabelecimento situado na província do Kwilu, na República Democrática do Congo."
+            },
+            "secondary": {
+              "period": "Ensino secundário",
+              "institution": "Institut Masangata",
+              "details": "Estabelecimento situado na província do Kwilu, na República Democrática do Congo."
+            },
+            "humanities": {
+              "period": "Humanidades",
+              "institution": "Complexe Scolaire Charles Mbutamuntu",
+              "details": "Concluí aí os estudos das humanidades e obtive o Diploma de Estado em agosto de 2022."
+            }
+          }
+        },
+        "academic": {
+          "title": "Percurso académico",
+          "entries": {
+            "scienceTechnology": {
+              "period": "2023",
+              "institution": "Universidade de Kinshasa (UNIKIN)",
+              "details": "Iniciei os estudos na Faculdade de Ciências e Tecnologias, no Departamento de Matemática, Estatística e Informática."
+            },
+            "economicsManagement": {
+              "period": "2025",
+              "institution": "Universidade de Kinshasa (UNIKIN)",
+              "details": "Em 2025, inscrevi-me também na Faculdade de Ciências Económicas e de Gestão, no Departamento de Informática de Gestão e Inglês Empresarial."
+            }
+          }
+        },
+        "training": {
+          "title": "Formações",
+          "entries": {
+            "leadership": {
+              "period": "2021",
+              "institution": "Formação em liderança — John Maxwell",
+              "details": "Percurso de desenvolvimento pessoal centrado nos princípios de liderança e na sua aplicação prática."
+            },
+            "bibleCourse": {
+              "period": "Setembro de 2021 – julho de 2022",
+              "institution": "Curso bíblico por correspondência",
+              "details": "Um período estruturado de estudo à distância e aprofundamento dos textos e ensinamentos bíblicos."
+            },
+            "webDevelopment": {
+              "period": "2025",
+              "institution": "Formação em desenvolvimento web",
+              "details": "Formação prática para adquirir e consolidar os fundamentos da criação e do desenvolvimento de sites."
+            },
+            "tvControlRoom": {
+              "period": "Julho de 2026",
+              "institution": "Formação em régie de TV digital",
+              "details": "Introdução à coordenação técnica de conteúdos, equipamentos e operações num ambiente televisivo."
+            }
+          }
+        }
+      }
+    }
   },
     "ProjectsPage": {
     "title": "Projetos",
@@ -106,6 +174,8 @@
       "emailPlaceholder": "nome@exemplo.com",
       "country": "País",
       "countryPlaceholder": "Selecione o seu país",
+      "countrySearchPlaceholder": "Pesquisar um país...",
+      "countryNoResults": "Nenhum país encontrado.",
       "phone": "Número de telefone",
       "phonePlaceholder": "Ex.: 81 234 5678",
       "message": "Mensagem",

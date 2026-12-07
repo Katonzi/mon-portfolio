@@ -2,9 +2,11 @@ import { notFound } from "next/navigation";
 import { Bricolage_Grotesque, Public_Sans } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
+import "flag-icons/css/flag-icons.min.css";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import IntroScreen from "@/components/IntroScreen";
 import "../globals.css";
 
 // Polices téléchargées au moment de la construction du site,
@@ -47,6 +49,7 @@ export default async function LocaleLayout({
     >
       <body className="flex min-h-screen flex-col">
         <NextIntlClientProvider>
+          <IntroScreen locale={locale} />
           <Header />
           <main className="mx-auto w-full max-w-6xl flex-1 px-5 sm:px-8">
             {children}

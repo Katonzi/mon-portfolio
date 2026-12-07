@@ -3,6 +3,7 @@
   "IntroScreen": {
     "name": "Denis Katonzi",
     "role": "Digital solutions creator and developer",
+    "description": "I turn your ideas into clear, useful digital experiences: websites, applications, and tools tailored to your needs. From concept to launch, every detail matters.",
     "portraitAlt": "Portrait of Denis Katonzi",
     "computerAlt": "Computer displaying code"
   },
@@ -71,7 +72,74 @@
     "p0": "My name is Denis Katonzi. I am passionate about computing and work as a developer. I have advanced skills and knowledge in web technologies. I dream of making my mark on the digital world by creating innovative solutions for Congo and beyond. I am currently looking for collaboration opportunities. My goal is to create all kinds of digital solutions through software development.",
     "p1": "I'm a web developer. I design and build custom websites and applications, with constant attention to clarity, performance and ease of use.",
     "p2": "My approach: understand your needs first, propose a fitting solution, then build it so it can grow with your business.",
-    "p3": "Have a project in mind? Let's talk."
+    "p3": "Have a project in mind? Let's talk.",
+    "journey": {
+      "title": "School and academic background",
+      "intro": "Choose a section to explore the milestones in my education.",
+      "openHint": "Click to view details",
+      "sections": {
+        "school": {
+          "title": "School education",
+          "entries": {
+            "primary": {
+              "period": "Primary school",
+              "institution": "EP Kipata-Katika",
+              "details": "Located in Kwilu Province, Democratic Republic of the Congo."
+            },
+            "secondary": {
+              "period": "Secondary school",
+              "institution": "Institut Masangata",
+              "details": "Located in Kwilu Province, Democratic Republic of the Congo."
+            },
+            "humanities": {
+              "period": "Humanities",
+              "institution": "Complexe Scolaire Charles Mbutamuntu",
+              "details": "I completed my humanities studies there and earned the State Diploma in August 2022."
+            }
+          }
+        },
+        "academic": {
+          "title": "Academic studies",
+          "entries": {
+            "scienceTechnology": {
+              "period": "2023",
+              "institution": "University of Kinshasa (UNIKIN)",
+              "details": "I began my studies in the Faculty of Science and Technology, in the Department of Mathematics, Statistics and Computer Science."
+            },
+            "economicsManagement": {
+              "period": "2025",
+              "institution": "University of Kinshasa (UNIKIN)",
+              "details": "In 2025, I also enrolled in the Faculty of Economics and Management, in the Department of Management Information Systems and Business English."
+            }
+          }
+        },
+        "training": {
+          "title": "Training",
+          "entries": {
+            "leadership": {
+              "period": "2021",
+              "institution": "Leadership training — John Maxwell",
+              "details": "A personal-development program focused on leadership principles and their practical application."
+            },
+            "bibleCourse": {
+              "period": "September 2021 – July 2022",
+              "institution": "Correspondence Bible course",
+              "details": "A structured period of distance study and reflection on biblical texts and teachings."
+            },
+            "webDevelopment": {
+              "period": "2025",
+              "institution": "Web development training",
+              "details": "Practical training to build and strengthen the fundamentals of website design and development."
+            },
+            "tvControlRoom": {
+              "period": "July 2026",
+              "institution": "Digital TV control-room training",
+              "details": "An introduction to coordinating technical equipment and production operations in a television environment."
+            }
+          }
+        }
+      }
+    }
   },
     "ProjectsPage": {
     "title": "Projects",
@@ -106,6 +174,8 @@
       "emailPlaceholder": "name@example.com",
       "country": "Country",
       "countryPlaceholder": "Select your country",
+      "countrySearchPlaceholder": "Search for a country...",
+      "countryNoResults": "No countries found.",
       "phone": "Phone number",
       "phonePlaceholder": "e.g. 81 234 5678",
       "message": "Message",

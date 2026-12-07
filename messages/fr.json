@@ -3,6 +3,7 @@
   "IntroScreen": {
     "name": "Denis Katonzi",
     "role": "Créateur de solutions numériques et développeur",
+    "description": "Je transforme vos idées en expériences numériques claires et utiles : sites web, applications et outils adaptés à vos besoins. De la conception à la mise en ligne, chaque détail compte.",
     "portraitAlt": "Portrait de Denis Katonzi",
     "computerAlt": "Ordinateur affichant du code"
   },
@@ -71,7 +72,74 @@
     "p0":"Je m'appelle Denis Katonzi. Passionné d’informatique, je suis développeur. j'ai une compétence et une connaissance avancée dans la technologie web. Je rêve de marquer le monde numérique en créant des solutions innovantes pour le Congo et le monde. Je suis actuellement à la recherche d'opportunités de collaboration. Mon objectif est de créer tout type de solution numéique en développement informatique.",
     "p1": "Je suis développeur web. Je conçois et réalise des sites et des applications sur mesure, avec un souci constant de clarté, de performance et de simplicité d'usage.",
     "p2": "Mon approche : comprendre d'abord votre besoin, proposer une solution adaptée, puis la construire de façon à ce qu'elle puisse évoluer avec votre activité.",
-    "p3": "Un projet en tête ? Parlons-en."
+    "p3": "Un projet en tête ? Parlons-en.",
+    "journey": {
+      "title": "Parcours scolaire et académique",
+      "intro": "Choisissez une rubrique pour découvrir les étapes de mon parcours.",
+      "openHint": "Cliquez pour afficher les détails",
+      "sections": {
+        "school": {
+          "title": "Parcours scolaire",
+          "entries": {
+            "primary": {
+              "period": "École primaire",
+              "institution": "EP Kipata-Katika",
+              "details": "Établissement situé dans la province du Kwilu, en République démocratique du Congo."
+            },
+            "secondary": {
+              "period": "Études secondaires",
+              "institution": "Institut Masangata",
+              "details": "Établissement situé dans la province du Kwilu, en République démocratique du Congo."
+            },
+            "humanities": {
+              "period": "Humanités",
+              "institution": "Complexe Scolaire Charles Mbutamuntu",
+              "details": "J'y ai suivi les humanités avant d'obtenir mon diplôme d'État en août 2022."
+            }
+          }
+        },
+        "academic": {
+          "title": "Parcours académique",
+          "entries": {
+            "scienceTechnology": {
+              "period": "2023",
+              "institution": "Université de Kinshasa (UNIKIN)",
+              "details": "Début de mes études à la Faculté des Sciences et Technologies, au département de Mathématiques, Statistique et Informatique."
+            },
+            "economicsManagement": {
+              "period": "2025",
+              "institution": "Université de Kinshasa (UNIKIN)",
+              "details": "En 2025, je me suis également inscrit à la Faculté des Sciences économiques et de Gestion, au département de l’Informatique de Gestion et Anglais des affaires."
+            }
+          }
+        },
+        "training": {
+          "title": "Formations",
+          "entries": {
+            "leadership": {
+              "period": "2021",
+              "institution": "Formation en leadership — John Maxwell",
+              "details": "Un parcours de développement personnel consacré aux principes du leadership et à leur mise en pratique."
+            },
+            "bibleCourse": {
+              "period": "Septembre 2021 – juillet 2022",
+              "institution": "Cours biblique par correspondance",
+              "details": "Une démarche d’étude suivie à distance, nourrie par l’approfondissement des textes et des enseignements bibliques."
+            },
+            "webDevelopment": {
+              "period": "2025",
+              "institution": "Formation en développement web",
+              "details": "Une formation pratique pour acquérir et consolider les bases de la conception et du développement de sites web."
+            },
+            "tvControlRoom": {
+              "period": "Juillet 2026",
+              "institution": "Formation en régie numérique TV",
+              "details": "Une formation orientée vers la coordination technique des contenus et des équipements en environnement télévisuel."
+            }
+          }
+        }
+      }
+    }
   },
     "ProjectsPage": {
     "title": "Réalisations",
@@ -106,6 +174,8 @@
       "emailPlaceholder": "nom@exemple.com",
       "country": "Pays",
       "countryPlaceholder": "Sélectionnez votre pays",
+      "countrySearchPlaceholder": "Rechercher un pays...",
+      "countryNoResults": "Aucun pays trouvé.",
       "phone": "Numéro de téléphone",
       "phonePlaceholder": "Ex. 81 234 5678",
       "message": "Message",

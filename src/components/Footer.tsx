@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { navItems } from "@/data/navigation";
 import { socialLinks } from "@/data/social";
 import { technologyIcons } from "@/data/icons";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const socialIconPaths: Record<string, string> = {
   GitHub: technologyIcons.GitHub,
@@ -39,69 +40,75 @@ export default async function Footer() {
       <div className="mx-auto w-full max-w-6xl px-5 py-8 sm:px-8 sm:py-12">
         <div className="grid grid-cols-2 gap-x-6 gap-y-7 md:grid-cols-3 md:gap-10">
           {/* Colonne 1 : identité */}
-          <div className="col-span-2 md:col-span-1">
+          <ScrollReveal variant="up" className="col-span-2 md:col-span-1">
             <p className="font-display text-lg font-semibold sm:text-xl">
               {common("brand")}
             </p>
             <p className="mt-2 max-w-xs text-sm text-white/70 sm:mt-3 sm:text-base">
               {t("tagline")}
             </p>
-          </div>
+          </ScrollReveal>
 
           {/* Colonne 2 : navigation */}
-          <nav aria-label={t("navigation")}>
-            <h2 className="text-xs font-semibold text-white/60 sm:text-sm">
-              {t("navigation")}
-            </h2>
-            <ul className="mt-3 space-y-2 text-sm sm:mt-4 sm:space-y-3 sm:text-base">
-              {navItems.map((item) => (
-                <li key={item.key}>
-                  <Link
-                    href={item.href}
-                    className="transition-colors hover:text-white/70 focus-visible:outline-white"
-                  >
-                    {nav(item.key)}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          {/* Colonne 3 : réseaux sociaux (masquée s'il n'y en a aucun) */}
-          {links.length > 0 && (
-            <div>
+          <ScrollReveal variant="up" delay={100}>
+            <nav aria-label={t("navigation")}>
               <h2 className="text-xs font-semibold text-white/60 sm:text-sm">
-                {t("social")}
+                {t("navigation")}
               </h2>
-              <ul className="mt-3 flex flex-wrap gap-2 sm:mt-4 sm:gap-3">
-                {links.map((link) => (
-                  <li key={link.name}>
-                    <a
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={link.name}
-                      title={link.name}
-                      className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 transition-colors hover:bg-white/15 focus-visible:outline-white"
+              <ul className="mt-3 space-y-2 text-sm sm:mt-4 sm:space-y-3 sm:text-base">
+                {navItems.map((item) => (
+                  <li key={item.key}>
+                    <Link
+                      href={item.href}
+                      className="transition-colors hover:text-white/70 focus-visible:outline-white"
                     >
-                      <svg
-                        aria-hidden="true"
-                        viewBox="0 0 24 24"
-                        className="h-5 w-5 fill-current"
-                      >
-                        <path d={getSocialIconPath(link.name)} />
-                      </svg>
-                    </a>
+                      {nav(item.key)}
+                    </Link>
                   </li>
                 ))}
               </ul>
-            </div>
+            </nav>
+          </ScrollReveal>
+
+          {/* Colonne 3 : réseaux sociaux (masquée s'il n'y en a aucun) */}
+          {links.length > 0 && (
+            <ScrollReveal variant="right" delay={180}>
+              <div>
+                <h2 className="text-xs font-semibold text-white/60 sm:text-sm">
+                  {t("social")}
+                </h2>
+                <ul className="mt-3 flex flex-wrap gap-2 sm:mt-4 sm:gap-3">
+                  {links.map((link) => (
+                    <li key={link.name}>
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={link.name}
+                        title={link.name}
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 transition-colors hover:bg-white/15 focus-visible:outline-white"
+                      >
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          className="h-5 w-5 fill-current"
+                        >
+                          <path d={getSocialIconPath(link.name)} />
+                        </svg>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </ScrollReveal>
           )}
         </div>
 
-        <p className="mt-8 border-t border-white/15 pt-5 text-xs text-white/60 sm:mt-12 sm:pt-6 sm:text-sm">
-          © {year} {common("brand")}. {t("rights")}
-        </p>
+        <ScrollReveal variant="blur">
+          <p className="mt-8 border-t border-white/15 pt-5 text-xs text-white/60 sm:mt-12 sm:pt-6 sm:text-sm">
+            © {year} {common("brand")}. {t("rights")}
+          </p>
+        </ScrollReveal>
       </div>
     </footer>
   );

@@ -59,6 +59,45 @@
     margin-inline: calc(50% - 50vw);
   }
 
+  .scroll-reveal {
+    opacity: 1;
+    transition:
+      opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 700ms cubic-bezier(0.22, 1, 0.36, 1),
+      filter 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .scroll-reveal[data-reveal-ready="true"]:not([data-revealed="true"]) {
+    opacity: 0;
+  }
+
+  .scroll-reveal--up[data-reveal-ready="true"]:not([data-revealed="true"]) {
+    transform: translate3d(0, 2rem, 0);
+  }
+
+  .scroll-reveal--left[data-reveal-ready="true"]:not([data-revealed="true"]) {
+    transform: translate3d(-2rem, 0, 0);
+  }
+
+  .scroll-reveal--right[data-reveal-ready="true"]:not([data-revealed="true"]) {
+    transform: translate3d(2rem, 0, 0);
+  }
+
+  .scroll-reveal--scale[data-reveal-ready="true"]:not([data-revealed="true"]) {
+    transform: scale(0.94);
+  }
+
+  .scroll-reveal--blur[data-reveal-ready="true"]:not([data-revealed="true"]) {
+    filter: blur(8px);
+    transform: translate3d(0, 1rem, 0);
+  }
+
+  .scroll-reveal:focus-within {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+
   /* Quadrillage discret, façon plan technique, pour les fonds bleus */
   .hero-grid {
     background-image:
@@ -72,5 +111,12 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .scroll-reveal {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    transition: none !important;
   }
 }
