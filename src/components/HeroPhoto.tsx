@@ -4,9 +4,9 @@ import { site } from "@/data/site";
 export default function HeroPhoto({ alt }: { alt: string }) {
   return (
     <div className="relative aspect-[4/5] w-full max-w-xs overflow-hidden rounded-md border border-line bg-surface sm:max-w-sm">
-      {site.heroPhoto ? (
+      {site.portrait ? (
         <Image
-          src={site.heroPhoto}
+          src={site.portrait}
           alt={alt}
           fill
           priority
