@@ -61,7 +61,7 @@ export default async function HomePage({
           </h2>
         </ScrollReveal>
 
-        <ul className="mt-10 grid gap-5 md:grid-cols-3">
+        <ul className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
           {services.map((key, index) => (
             <li key={key}>
               <ScrollReveal

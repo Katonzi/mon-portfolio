@@ -10,19 +10,21 @@ type Project = {
   year: number;
   technologies: string[];
   image?: string;
+  imageFit?: "cover" | "contain";
 };
 
 export const projects: Project[] = [
   {
-    slug: "exemple-un",
+    slug: "aurora",
     year: 2026,
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-    image: "/images/projects/exemple-un.svg",
+    image: "/images/aurora.jpg",
   },
   {
-    slug: "exemple-deux",
+    slug: "with-god",
     year: 2025,
-    technologies: ["React", "Python"],
-    image: "/images/projects/exemple-deux.svg",
+    technologies: ["Node.js", "MySQL", "React", "React Native"],
+    image: "/images/with-god.png",
+    imageFit: "contain",
   },
 ];

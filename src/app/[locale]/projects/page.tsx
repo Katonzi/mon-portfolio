@@ -42,7 +42,11 @@ export default async function ProjectsPage({
                       fill
                       loading={index === 0 ? "eager" : "lazy"}
                       sizes="(min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className={
+                        project.imageFit === "contain"
+                          ? "object-contain"
+                          : "object-cover transition-transform duration-500 group-hover:scale-105"
+                      }
                     />
                   ) : (
                     <div

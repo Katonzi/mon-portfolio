@@ -18,6 +18,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Contact form email
+
+Copy `.env.example` to `.env.local` and set `API_EMAIL` to your Resend API key
+and `CONTACT_TO_EMAIL` to the address that should receive contact messages.
+`RESEND_FROM_EMAIL` defaults to Resend's `onboarding@resend.dev` sender for
+testing; production sending requires a verified sending domain in Resend.
+Restart the development server after changing environment variables.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More

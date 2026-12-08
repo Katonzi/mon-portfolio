@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" rx="32" fill="#0c1f5c"/>
+  <g fill="none" stroke="#9eb2ff" stroke-width="8">
+    <path d="M390 260h170v120H390zM640 260h170v120H640zM515 500h170v120H515z"/>
+    <path d="M475 380v55h250v-55M600 435v65"/>
+  </g>
+  <g fill="#f4f6f9">
+    <rect x="410" y="286" width="130" height="14" rx="7"/>
+    <rect x="410" y="322" width="92" height="10" rx="5" opacity=".65"/>
+    <rect x="410" y="346" width="112" height="10" rx="5" opacity=".4"/>
+    <rect x="660" y="286" width="130" height="14" rx="7"/>
+    <rect x="660" y="322" width="92" height="10" rx="5" opacity=".65"/>
+    <rect x="660" y="346" width="112" height="10" rx="5" opacity=".4"/>
+    <rect x="535" y="526" width="130" height="14" rx="7"/>
+    <rect x="535" y="562" width="92" height="10" rx="5" opacity=".65"/>
+    <rect x="535" y="586" width="112" height="10" rx="5" opacity=".4"/>
+  </g>
+  <g fill="#2447d1" stroke="#f4f6f9" stroke-width="8">
+    <circle cx="475" cy="380" r="13"/>
+    <circle cx="725" cy="380" r="13"/>
+    <circle cx="600" cy="500" r="13"/>
+  </g>
+</svg>

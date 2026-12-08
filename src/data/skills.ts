@@ -3,14 +3,25 @@
 export const skillGroups = [
   {
     key: "frontend",
-    technologies: ["JavaScript", "React", "Next.js", "TypeScript", "Tailwind CSS"],
+    technologies: [
+      "JavaScript",
+      "React",
+      "React Native",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+    ],
   },
   {
     key: "backend",
-    technologies: ["Python", "Node.js", "Express"],
+    technologies: ["Python", "Django", "Node.js", "Express", "ASP.NET"],
   },
   {
     key: "tools",
-    technologies: ["Git", "GitHub", "Vercel"],
+    technologies: ["Git", "GitHub", "GitLab", "Vercel"],
+  },
+  {
+    key: "database",
+    technologies: ["MySQL", "PostgreSQL"],
   },
 ] as const;

@@ -337,6 +337,12 @@ export default function ContactForm({
         )}
       </div>
 
+      {state.status === "error" && state.sendFailed && (
+        <p role="alert" className="text-sm text-red-700">
+          {t("errors.send")}
+        </p>
+      )}
+
       <button
         type="submit"
         disabled={isPending}

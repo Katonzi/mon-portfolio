@@ -20,23 +20,23 @@
   "LanguageSwitcher": { "label": "Language" },
     "Footer": {
     "rights": "All rights reserved.",
-    "tagline": "Web developer: custom websites and applications.",
+      "tagline": "Web developer and creator of custom digital solutions.",
     "navigation": "Navigation",
     "social": "Social"
   },
   "HomePage": {
-    "title": "I'm a web developer building custom digital solutions.",
-    "subtitle": "Websites, web applications and tools tailored to your business, from the first idea to launch.",
+    "title": "I'm a web developer designing custom digital solutions.",
+    "subtitle": "Websites, applications and tools tailored to your business, from concept to launch.",
     "ctaProjects": "See my work",
     "ctaContact": "Get in touch"
   },
   "SkillsPage": {
     "title": "Skills",
-    "intro": "The technologies and know-how I put to work on your projects.",
+    "intro": "The technologies and expertise I bring to your projects, from design to launch.",
     "view": "View project",
     "images": {
       "python": {
-        "label": "Python programming",
+        "label": "Software development",
         "alt": "Computer screen displaying Python code"
       },
       "ai": {
@@ -50,29 +50,37 @@
       "broadcast": {
         "label": "Digital TV control room",
         "alt": "Multiview screen in a video production studio"
+      },
+      "databases": {
+        "label": "SQL databases",
+        "alt": "Diagram of connected database tables"
       }
     },
     "groups": {
       "frontend": {
-        "title": "Web interfaces",
-        "description": "Modern, fast interfaces that adapt to every screen, from phones to desktops."
+        "title": "Web and mobile interfaces",
+        "description": "Modern, fast interfaces that adapt to every screen, for both web and mobile."
       },
       "backend": {
         "title": "Logic and data",
-        "description": "What happens behind the scenes: data processing, APIs and databases."
+        "description": "What happens behind the scenes: business logic, APIs and data processing with Python (Django), Node.js (Express) and ASP.NET."
       },
       "tools": {
         "title": "Tools and deployment",
-        "description": "Version control, deployment and maintenance, so your site stays reliable over time."
+        "description": "Version control (Git, GitHub, GitLab), deployment and maintenance, so your solution stays reliable over time."
+      },
+      "database": {
+        "title": "Databases",
+        "description": "Designing and building SQL databases with leading database management systems, including MySQL and PostgreSQL."
       }
     }
   },
   "AboutPage": {
     "title": "About",
-    "p0": "My name is Denis Katonzi. I am passionate about computing and work as a developer. I have advanced skills and knowledge in web technologies. I dream of making my mark on the digital world by creating innovative solutions for Congo and beyond. I am currently looking for collaboration opportunities. My goal is to create all kinds of digital solutions through software development.",
-    "p1": "I'm a web developer. I design and build custom websites and applications, with constant attention to clarity, performance and ease of use.",
+    "p0": "My name is Denis Katonzi. Passionate about computing, I am a developer with advanced expertise in web technologies. My ambition is to make my mark on the digital world by creating innovative solutions for Congo and beyond. I am currently looking for collaboration opportunities. My goal is to design all kinds of digital solutions through software development.",
+    "p1": "I design and build custom websites and applications, with constant attention to clarity, performance and ease of use.",
     "p2": "My approach: understand your needs first, propose a fitting solution, then build it so it can grow with your business.",
-    "p3": "Have a project in mind? Let's talk.",
+    "p3": "Have a project in mind? Let’s talk.",
     "journey": {
       "title": "School and academic background",
       "intro": "Choose a section to explore the milestones in my education.",
@@ -143,15 +151,15 @@
   },
     "ProjectsPage": {
     "title": "Projects",
-    "intro": "A selection of work, from the first idea to launch.",
+    "intro": "A selection of my work, from concept to launch. More projects will be added over time.",
     "items": {
-      "exemple-un": {
-        "title": "Website for a local business",
-        "summary": "A fast, multilingual site presenting a small company's services and collecting contact requests."
+      "aurora": {
+        "title": "Aurora Hotel website",
+        "summary": "Design and development of the Aurora Hotel website to present the property and its services online."
       },
-      "exemple-deux": {
-        "title": "Task management application",
-        "summary": "A web application to organise team tasks, with user accounts and progress tracking."
+      "with-god": {
+        "title": "With God, an app for the Christian community",
+        "summary": "A web and mobile app for the Christian community, featuring messaging and prayer-intention posts, among other features."
       }
     }
   },
@@ -160,8 +168,8 @@
       "imageAlt": "Project preview: {title}",
     "technologies": "Technologies",
     "descriptions": {
-      "exemple-un": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up.",
-      "exemple-deux": "Detailed project description: the initial need, the solution delivered and the result achieved. This text is a placeholder and will be replaced by a real project write-up."
+      "aurora": "I designed and built the Aurora Hotel website to introduce the property to visitors and give it a professional online presence.",
+      "with-god": "With God is an app for the Christian community. It includes messaging and prayer-intention posts, among other features. The web version was built with Node.js, MySQL and React; the mobile version with React Native."
     }
   },
     "ContactPage": {
@@ -174,7 +182,7 @@
       "emailPlaceholder": "name@example.com",
       "country": "Country",
       "countryPlaceholder": "Select your country",
-      "countrySearchPlaceholder": "Search for a country...",
+      "countrySearchPlaceholder": "Search for a country…",
       "countryNoResults": "No countries found.",
       "phone": "Phone number",
       "phonePlaceholder": "e.g. 81 234 5678",
@@ -190,7 +198,8 @@
       "email": "Please enter a valid email address.",
       "country": "Please select a valid country.",
       "phone": "Please enter a valid phone number for this country.",
-      "message": "Your message must be at least 10 characters long."
+      "message": "Your message must be at least 10 characters long.",
+      "send": "The message could not be sent. Please try again later."
     },
     "success": {
       "title": "Message sent",
@@ -208,11 +217,15 @@
         },
         "apps": {
           "title": "Web applications",
-          "text": "Custom tools: user accounts, dashboards, data management, shaped around your needs."
+          "text": "Management applications for mobile, desktop or web, carefully built to professional standards."
         },
         "care": {
           "title": "Updates and maintenance",
-          "text": "Updates, fixes and new features, so your site stays reliable and keeps growing."
+          "text": "Updates, fixes and new features, so your solution stays reliable and keeps growing."
+        },
+        "databases": {
+          "title": "Databases",
+          "text": "Designing and building SQL databases with leading database management systems, including MySQL and PostgreSQL."
         }
       }
     },
@@ -228,23 +241,23 @@
   },
     "SkillsProcess": {
     "title": "How I work",
-    "intro": "A simple process, so you always know where things stand.",
+    "intro": "A clear four-step process, so you always know where things stand.",
     "steps": {
       "understand": {
         "title": "Understand",
-        "text": "We define your needs, goals and constraints together before a single line of code is written."
+        "text": "We define your needs, goals and constraints together before writing a single line of code. This lays a solid foundation and helps avoid surprises."
       },
       "design": {
         "title": "Design",
-        "text": "I propose a clear structure and mockup for you to approve before development starts."
+        "text": "I propose a clear structure and mockup for you to approve before development begins, so you can picture the result before it is built."
       },
       "build": {
         "title": "Build",
-        "text": "I develop in stages, showing progress regularly so we can adjust along the way."
+        "text": "I develop in successive stages and share regular progress updates so we can adjust as we go."
       },
       "evolve": {
         "title": "Evolve",
-        "text": "Launch, follow-up and improvements: the site keeps growing with your business."
+        "text": "Launch, follow-up and improvements: your solution keeps growing and adapting to changes in your business."
       }
     }
   }

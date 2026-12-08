@@ -23,6 +23,10 @@ const skillsHeroImages = [
     key: "broadcast",
     src: "https://images.unsplash.com/photo-1768222935380-0a3a76fbb42e?auto=format&fit=crop&w=1200&q=85",
   },
+  {
+    key: "databases",
+    src: "/images/database-schema.svg",
+  },
 ] as const;
 
 export default async function SkillsPage({

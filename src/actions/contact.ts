@@ -17,19 +17,22 @@ export type FieldErrors = {
   message?: string;
 };
 
+type ContactValues = {
+  name: string;
+  email: string;
+  phone: string;
+  country: string;
+  message: string;
+};
+
 export type ContactState =
   | { status: "idle" }
   | { status: "success" }
   | {
       status: "error";
       errors: FieldErrors;
-      values: {
-        name: string;
-        email: string;
-        phone: string;
-        country: string;
-        message: string;
-      };
+      sendFailed?: boolean;
+      values: ContactValues;
     };
 
 export async function sendMessage(
@@ -61,6 +64,7 @@ export async function sendMessage(
       ? parsePhoneNumberFromString(phone, country)
       : undefined;
   const message = String(formData.get("message") ?? "").trim();
+  const values = { name, email, phone, country: countryValue, message };
 
   // Vérification des champs
   const errors: FieldErrors = {};
@@ -84,7 +88,7 @@ export async function sendMessage(
     return {
       status: "error",
       errors,
-      values: { name, email, phone, country: countryValue, message },
+      values,
     };
   }
 
@@ -92,16 +96,59 @@ export async function sendMessage(
     throw new Error("Contact phone validation did not produce a valid number.");
   }
 
-  // Étape 4b : c'est ici qu'on enverra l'e-mail.
-  // Pour l'instant, le message s'affiche simplement dans le terminal.
-  console.log("Nouveau message de contact :", {
-    name,
-    email,
-    phone: parsedPhone.formatInternational(),
-    callingCode: `+${getCountryCallingCode(country)}`,
-    country,
-    message,
-  });
+  const apiKey = process.env.API_EMAIL;
+  const recipient = process.env.CONTACT_TO_EMAIL;
+  const from =
+    process.env.RESEND_FROM_EMAIL?.trim() ||
+    "Portfolio <onboarding@resend.dev>";
+
+  if (!apiKey || !recipient) {
+    const missing = [
+      !apiKey && "API_EMAIL",
+      !recipient && "CONTACT_TO_EMAIL",
+    ].filter(Boolean);
+    console.error(
+      `Contact email is not configured. Missing: ${missing.join(", ")}`
+    );
+    return { status: "error", errors: {}, sendFailed: true, values };
+  }
+
+  let response: Response;
+  try {
+    response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from,
+        to: [recipient],
+        reply_to: email,
+        subject: "Nouveau message depuis le formulaire de contact",
+        text: [
+          `Nom : ${name}`,
+          `Adresse e-mail : ${email}`,
+          `Téléphone : ${parsedPhone.formatInternational()}`,
+          `Indicatif : +${getCountryCallingCode(country)}`,
+          `Pays : ${country}`,
+          "",
+          "Message :",
+          message,
+        ].join("\n"),
+      }),
+    });
+  } catch (error) {
+    console.error("Could not reach Resend while sending a contact email.", error);
+    return { status: "error", errors: {}, sendFailed: true, values };
+  }
+
+  if (!response.ok) {
+    console.error(
+      `Resend rejected a contact email (${response.status} ${response.statusText}).`
+    );
+    return { status: "error", errors: {}, sendFailed: true, values };
+  }
 
   return { status: "success" };
 }

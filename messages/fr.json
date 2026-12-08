@@ -2,7 +2,7 @@
   "Common": { "brand": "Mon Portfolio" },
   "IntroScreen": {
     "name": "Denis Katonzi",
-    "role": "Créateur de solutions numériques et développeur",
+    "role": "Développeur et créateur de solutions numériques",
     "description": "Je transforme vos idées en expériences numériques claires et utiles : sites web, applications et outils adaptés à vos besoins. De la conception à la mise en ligne, chaque détail compte.",
     "portraitAlt": "Portrait de Denis Katonzi",
     "computerAlt": "Ordinateur affichant du code"
@@ -18,30 +18,30 @@
     "home": "Accueil"
   },
   "LanguageSwitcher": { "label": "Langue" },
-    "Footer": {
+  "Footer": {
     "rights": "Tous droits réservés.",
-    "tagline": "Développeur web : sites et applications sur mesure.",
+    "tagline": "Développeur web et créateur de solutions numériques sur mesure.",
     "navigation": "Navigation",
     "social": "Réseaux"
   },
   "HomePage": {
-    "title": "Développeur web, je crée des solutions digitales sur mesure.",
-    "subtitle": "Sites, applications web et outils adaptés à votre activité, de l'idée à la mise en ligne.",
+    "title": "Développeur web, je conçois des solutions numériques sur mesure.",
+    "subtitle": "Sites web, applications et outils adaptés à votre activité, de l’idée à la mise en ligne.",
     "ctaProjects": "Voir mes réalisations",
     "ctaContact": "Me contacter"
   },
   "SkillsPage": {
     "title": "Compétences",
-    "intro": "Les technologies et les savoir-faire que je mets au service de vos projets.",
+    "intro": "Les technologies et les savoir-faire que je mets au service de vos projets, de la conception à la mise en ligne.",
     "view": "Voir le projet",
     "images": {
       "python": {
-        "label": "Programmation Python",
+        "label": "Développement logiciel",
         "alt": "Écran affichant du code Python"
       },
       "ai": {
         "label": "Intelligence artificielle",
-        "alt": "Circuit électronique en forme de cerveau, illustrant l'intelligence artificielle"
+        "alt": "Circuit électronique en forme de cerveau, illustrant l’intelligence artificielle"
       },
       "cloud": {
         "label": "Cloud computing",
@@ -50,29 +50,37 @@
       "broadcast": {
         "label": "Régie TV numérique",
         "alt": "Écran multivue dans un studio de production vidéo"
+      },
+      "databases": {
+        "label": "Bases de données SQL",
+        "alt": "Schéma de tables de base de données reliées entre elles"
       }
     },
     "groups": {
       "frontend": {
-        "title": "Interfaces web",
-        "description": "Des interfaces modernes, rapides et adaptées à tous les écrans, du mobile à l'ordinateur."
+        "title": "Interfaces web et mobiles",
+        "description": "Des interfaces modernes, rapides et adaptées à tous les écrans, pour le web comme pour le mobile."
       },
       "backend": {
         "title": "Logique et données",
-        "description": "Le fonctionnement en coulisses : traitement des données, API et bases de données."
+        "description": "Le fonctionnement en coulisses : logique métier, API et traitement des données, avec Python (Django), Node.js (Express) et ASP.NET."
       },
       "tools": {
         "title": "Outils et mise en ligne",
-        "description": "Versionnage du code, déploiement et maintenance, pour que votre site reste fiable dans le temps."
+        "description": "Gestion de versions (Git, GitHub, GitLab), déploiement et maintenance, pour que votre solution reste fiable dans le temps."
+      },
+      "database": {
+        "title": "Bases de données",
+        "description": "Conception et création de bases de données SQL, avec les principaux systèmes de gestion, dont MySQL et PostgreSQL."
       }
     }
   },
   "AboutPage": {
     "title": "À propos",
-    "p0":"Je m'appelle Denis Katonzi. Passionné d’informatique, je suis développeur. j'ai une compétence et une connaissance avancée dans la technologie web. Je rêve de marquer le monde numérique en créant des solutions innovantes pour le Congo et le monde. Je suis actuellement à la recherche d'opportunités de collaboration. Mon objectif est de créer tout type de solution numéique en développement informatique.",
-    "p1": "Je suis développeur web. Je conçois et réalise des sites et des applications sur mesure, avec un souci constant de clarté, de performance et de simplicité d'usage.",
-    "p2": "Mon approche : comprendre d'abord votre besoin, proposer une solution adaptée, puis la construire de façon à ce qu'elle puisse évoluer avec votre activité.",
-    "p3": "Un projet en tête ? Parlons-en.",
+    "p0": "Je m’appelle Denis Katonzi. Passionné d’informatique, je suis développeur, avec une maîtrise avancée des technologies web. Mon ambition est de marquer le monde du numérique en créant des solutions innovantes pour le Congo et pour le monde. Je suis actuellement à la recherche d’opportunités de collaboration. Mon objectif : concevoir tout type de solution numérique dans le domaine du développement informatique.",
+    "p1": "Je conçois et réalise des sites web et des applications sur mesure, avec un souci constant de clarté, de performance et de simplicité d’usage.",
+    "p2": "Mon approche : comprendre d’abord votre besoin, proposer une solution adaptée, puis la construire de façon à ce qu’elle puisse évoluer avec votre activité.",
+    "p3": "Un projet en tête\u00a0? Parlons-en.",
     "journey": {
       "title": "Parcours scolaire et académique",
       "intro": "Choisissez une rubrique pour découvrir les étapes de mon parcours.",
@@ -94,7 +102,7 @@
             "humanities": {
               "period": "Humanités",
               "institution": "Complexe Scolaire Charles Mbutamuntu",
-              "details": "J'y ai suivi les humanités avant d'obtenir mon diplôme d'État en août 2022."
+              "details": "J’y ai effectué mes humanités, avant d’obtenir mon diplôme d’État en août 2022."
             }
           }
         },
@@ -104,12 +112,12 @@
             "scienceTechnology": {
               "period": "2023",
               "institution": "Université de Kinshasa (UNIKIN)",
-              "details": "Début de mes études à la Faculté des Sciences et Technologies, au département de Mathématiques, Statistique et Informatique."
+              "details": "Début de mes études à la Faculté des Sciences et Technologies, au sein du département de Mathématiques, Statistique et Informatique."
             },
             "economicsManagement": {
               "period": "2025",
               "institution": "Université de Kinshasa (UNIKIN)",
-              "details": "En 2025, je me suis également inscrit à la Faculté des Sciences économiques et de Gestion, au département de l’Informatique de Gestion et Anglais des affaires."
+              "details": "En 2025, je me suis également inscrit à la Faculté des Sciences économiques et de Gestion, au département d’Informatique de gestion et d’Anglais des affaires."
             }
           }
         },
@@ -124,7 +132,7 @@
             "bibleCourse": {
               "period": "Septembre 2021 – juillet 2022",
               "institution": "Cours biblique par correspondance",
-              "details": "Une démarche d’étude suivie à distance, nourrie par l’approfondissement des textes et des enseignements bibliques."
+              "details": "Une démarche d’étude suivie à distance, centrée sur l’approfondissement des textes et des enseignements bibliques."
             },
             "webDevelopment": {
               "period": "2025",
@@ -134,39 +142,39 @@
             "tvControlRoom": {
               "period": "Juillet 2026",
               "institution": "Formation en régie numérique TV",
-              "details": "Une formation orientée vers la coordination technique des contenus et des équipements en environnement télévisuel."
+              "details": "Une formation axée sur la coordination technique des contenus et des équipements en environnement télévisuel."
             }
           }
         }
       }
     }
   },
-    "ProjectsPage": {
+  "ProjectsPage": {
     "title": "Réalisations",
-    "intro": "Une sélection de travaux, de l'idée à la mise en ligne.",
+    "intro": "Une sélection de mes travaux, de l’idée à la mise en ligne. D’autres réalisations viendront s’ajouter au fil du temps.",
     "items": {
-      "exemple-un": {
-        "title": "Site vitrine d'une entreprise locale",
-        "summary": "Un site rapide et multilingue pour présenter les services d'une petite entreprise et recevoir des demandes de contact."
+      "aurora": {
+        "title": "Site web de l’hôtel Aurora",
+        "summary": "Conception et réalisation du site web de l’hôtel Aurora, pour présenter l’établissement et son activité en ligne."
       },
-      "exemple-deux": {
-        "title": "Application de gestion de tâches",
-        "summary": "Une application web pour organiser les tâches d'une équipe, avec comptes utilisateurs et suivi de l'avancement."
+      "with-god": {
+        "title": "With God, application pour la communauté chrétienne",
+        "summary": "Une application web et mobile pensée pour la communauté chrétienne, avec une messagerie et la publication d’intentions de prière, entre autres fonctionnalités."
       }
     }
   },
-    "ProjectDetail": {
+  "ProjectDetail": {
     "back": "Retour aux réalisations",
-    "imageAlt": "Aperçu du projet : {title}",
+    "imageAlt": "Aperçu du projet\u00a0: {title}",
     "technologies": "Technologies",
     "descriptions": {
-      "exemple-un": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet.",
-      "exemple-deux": "Description détaillée du projet : le besoin de départ, la solution apportée et le résultat obtenu. Ce texte est provisoire et sera remplacé par la présentation d'un vrai projet."
+      "aurora": "J’ai conçu et réalisé le site web de l’hôtel Aurora, afin de présenter l’établissement à ses visiteurs et de lui offrir une vitrine professionnelle en ligne.",
+      "with-god": "With God est une application destinée à la communauté chrétienne. Elle comprend notamment une messagerie et la publication d’intentions de prière, entre autres fonctionnalités. La version web a été développée avec Node.js, MySQL et React\u00a0; la version mobile, avec React Native."
     }
   },
-    "ContactPage": {
+  "ContactPage": {
     "title": "Contact",
-    "intro": "Parlez-moi de votre projet : je vous réponds dès que possible.",
+    "intro": "Parlez-moi de votre projet\u00a0: je vous réponds dès que possible.",
     "fields": {
       "name": "Nom",
       "namePlaceholder": "Ex. Denis Katonzi",
@@ -174,7 +182,7 @@
       "emailPlaceholder": "nom@exemple.com",
       "country": "Pays",
       "countryPlaceholder": "Sélectionnez votre pays",
-      "countrySearchPlaceholder": "Rechercher un pays...",
+      "countrySearchPlaceholder": "Rechercher un pays…",
       "countryNoResults": "Aucun pays trouvé.",
       "phone": "Numéro de téléphone",
       "phonePlaceholder": "Ex. 81 234 5678",
@@ -190,14 +198,15 @@
       "email": "Veuillez saisir une adresse e-mail valide.",
       "country": "Veuillez sélectionner un pays valide.",
       "phone": "Veuillez saisir un numéro de téléphone valide pour ce pays.",
-      "message": "Votre message doit contenir au moins 10 caractères."
+      "message": "Votre message doit contenir au moins 10 caractères.",
+      "send": "Le message n’a pas pu être envoyé. Veuillez réessayer plus tard."
     },
     "success": {
       "title": "Message envoyé",
       "text": "Merci pour votre message. Je reviens vers vous très vite."
     }
   },
-    "HomeSections": {
+  "HomeSections": {
     "photoAlt": "Photo de présentation",
     "services": {
       "title": "Ce que je fais",
@@ -208,11 +217,15 @@
         },
         "apps": {
           "title": "Applications",
-          "text": "Des application de gestion, que ce soit des applications mobiles, Desktop ou Web. Avec une réalisation propre et professionnelle."
+          "text": "Des applications de gestion, mobiles, de bureau ou web, réalisées avec soin et dans le respect des standards professionnels."
         },
         "care": {
           "title": "Évolution et maintenance",
-          "text": "Mises à jour, corrections et nouvelles fonctionnalités, pour que votre site reste fiable et continue de grandir."
+          "text": "Mises à jour, corrections et nouvelles fonctionnalités, pour que votre solution reste fiable et continue de grandir."
+        },
+        "databases": {
+          "title": "Bases de données",
+          "text": "Conception et création de bases de données SQL, avec les principaux systèmes de gestion, dont MySQL et PostgreSQL."
         }
       }
     },
@@ -221,32 +234,31 @@
       "all": "Voir toutes les réalisations"
     },
     "cta": {
-      "title": "Un projet en tête ?",
-      "text": "Décrivez-moi votre besoin : nous verrons ensemble la meilleure façon d'y répondre.",
+      "title": "Un projet en tête\u00a0?",
+      "text": "Décrivez-moi votre besoin\u00a0: nous déterminerons ensemble la meilleure façon d’y répondre.",
       "button": "Me contacter"
     }
   },
-    "SkillsProcess": {
+  "SkillsProcess": {
     "title": "Ma façon de travailler",
-    "intro": "Un déroulement simple, pour que vous sachiez toujours où nous en sommes.",
+    "intro": "Un déroulement clair, en quatre étapes, pour que vous sachiez toujours où nous en sommes.",
     "steps": {
       "understand": {
         "title": "Comprendre",
-        "text": "Nous définissons ensemble votre besoin, vos objectifs et vos contraintes avant d'écrire la moindre ligne de code."
+        "text": "Nous définissons ensemble votre besoin, vos objectifs et vos contraintes avant d’écrire la moindre ligne de code. Cette étape pose des bases solides et évite les mauvaises surprises."
       },
       "design": {
         "title": "Concevoir",
-        "text": "Je vous propose une structure et une maquette claires, que vous validez avant la réalisation."
+        "text": "Je vous propose une structure et une maquette claires, que vous validez avant le début de la réalisation. Vous visualisez ainsi le résultat avant qu’il ne soit construit."
       },
       "build": {
         "title": "Réaliser",
-        "text": "Je développe par étapes, en vous montrant l'avancement régulièrement pour ajuster au fil de l'eau."
+        "text": "Je développe par étapes successives et je vous présente régulièrement l’avancement, afin d’ajuster le travail au fil de l’eau."
       },
       "evolve": {
         "title": "Faire évoluer",
-        "text": "Mise en ligne, suivi et améliorations : le site continue de grandir avec votre activité."
+        "text": "Mise en ligne, suivi et améliorations\u00a0: votre solution continue de grandir et de s’adapter à l’évolution de votre activité."
       }
     }
   }
-  
 }

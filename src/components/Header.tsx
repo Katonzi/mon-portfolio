@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -7,7 +8,6 @@ import { navItems } from "@/data/navigation";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Header() {
-  const common = useTranslations("Common");
   const t = useTranslations("Nav");
   const pathname = usePathname(); // page actuelle, sans la langue
   const [open, setOpen] = useState(false); // menu mobile ouvert ou fermé
@@ -24,9 +24,16 @@ export default function Header() {
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="font-display text-xl font-semibold tracking-tight"
+          className="inline-flex items-center gap-2 font-display text-xl font-semibold tracking-tight"
         >
-          {common("brand")}
+          <Image
+            src="/images/denis.jpg"
+            alt=""
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded-full object-cover"
+          />
+          <span>Denis Katonzi</span>
         </Link>
 
         {/* Navigation complète : cachée par défaut, visible à partir de 1024 px */}

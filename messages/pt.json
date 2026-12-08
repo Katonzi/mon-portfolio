@@ -20,23 +20,23 @@
   "LanguageSwitcher": { "label": "Idioma" },
     "Footer": {
     "rights": "Todos os direitos reservados.",
-    "tagline": "Desenvolvedor web: sites e aplicações por medida.",
+    "tagline": "Programador web e criador de soluções digitais por medida.",
     "navigation": "Navegação",
     "social": "Redes"
   },
   "HomePage": {
-    "title": "Sou desenvolvedor web e crio soluções digitais por medida.",
-    "subtitle": "Sites, aplicações web e ferramentas adaptadas ao seu negócio, da ideia à publicação.",
+    "title": "Sou programador web e concebo soluções digitais por medida.",
+    "subtitle": "Sites, aplicações e ferramentas adaptadas à sua atividade, da ideia à publicação.",
     "ctaProjects": "Ver os meus projetos",
     "ctaContact": "Entrar em contacto"
   },
   "SkillsPage": {
     "title": "Competências",
-    "intro": "As tecnologias e o know-how que coloco ao serviço dos seus projetos.",
+    "intro": "As tecnologias e os conhecimentos que coloco ao serviço dos seus projetos, da conceção à publicação.",
     "view": "Ver projeto",
     "images": {
       "python": {
-        "label": "Programação em Python",
+        "label": "Desenvolvimento de software",
         "alt": "Ecrã de computador com código Python"
       },
       "ai": {
@@ -50,29 +50,37 @@
       "broadcast": {
         "label": "Realização de TV digital",
         "alt": "Ecrã multivista num estúdio de produção de vídeo"
+      },
+      "databases": {
+        "label": "Bases de dados SQL",
+        "alt": "Diagrama de tabelas de bases de dados relacionadas"
       }
     },
     "groups": {
       "frontend": {
-        "title": "Interfaces web",
-        "description": "Interfaces modernas e rápidas, adaptadas a todos os ecrãs, do telemóvel ao computador."
+        "title": "Interfaces web e móveis",
+        "description": "Interfaces modernas e rápidas, adaptadas a todos os ecrãs, tanto para a web como para dispositivos móveis."
       },
       "backend": {
         "title": "Lógica e dados",
-        "description": "O que acontece nos bastidores: tratamento de dados, APIs e bases de dados."
+        "description": "O que acontece nos bastidores: lógica de negócio, APIs e processamento de dados, com Python (Django), Node.js (Express) e ASP.NET."
       },
       "tools": {
         "title": "Ferramentas e publicação",
-        "description": "Controlo de versões, publicação e manutenção, para que o seu site se mantenha fiável ao longo do tempo."
+        "description": "Gestão de versões (Git, GitHub e GitLab), publicação e manutenção, para que a sua solução se mantenha fiável ao longo do tempo."
+      },
+      "database": {
+        "title": "Bases de dados",
+        "description": "Conceção e criação de bases de dados SQL com os principais sistemas de gestão, incluindo MySQL e PostgreSQL."
       }
     }
   },
   "AboutPage": {
     "title": "Sobre",
-    "p0": "Chamo-me Denis Katonzi. Sou apaixonado por informática e sou desenvolvedor. Tenho competências e conhecimentos avançados em tecnologias web. Sonho em deixar a minha marca no mundo digital, criando soluções inovadoras para o Congo e para o mundo. Estou atualmente à procura de oportunidades de colaboração. O meu objetivo é criar todo o tipo de soluções digitais através do desenvolvimento de software.",
-    "p1": "Sou desenvolvedor web. Desenho e construo sites e aplicações por medida, com atenção constante à clareza, ao desempenho e à facilidade de utilização.",
+    "p0": "Chamo-me Denis Katonzi. Apaixonado por informática, sou programador e tenho conhecimentos avançados de tecnologias web. A minha ambição é deixar a minha marca no mundo digital, criando soluções inovadoras para o Congo e para o mundo. Procuro atualmente oportunidades de colaboração. O meu objetivo: conceber todo o tipo de soluções digitais no domínio do desenvolvimento de software.",
+    "p1": "Concebo e desenvolvo sites e aplicações por medida, com atenção constante à clareza, ao desempenho e à facilidade de utilização.",
     "p2": "A minha abordagem: perceber primeiro a sua necessidade, propor uma solução adequada e construí-la para que possa crescer com o seu negócio.",
-    "p3": "Tem um projeto em mente? Vamos conversar.",
+    "p3": "Tem um projeto em mente\u00a0? Vamos conversar.",
     "journey": {
       "title": "Percurso escolar e académico",
       "intro": "Escolha uma secção para conhecer as etapas do meu percurso.",
@@ -143,15 +151,15 @@
   },
     "ProjectsPage": {
     "title": "Projetos",
-    "intro": "Uma seleção de trabalhos, da ideia à publicação.",
+    "intro": "Uma seleção dos meus trabalhos, da ideia à publicação. Serão acrescentados mais projetos ao longo do tempo.",
     "items": {
-      "exemple-un": {
-        "title": "Site para uma empresa local",
-        "summary": "Um site rápido e multilingue que apresenta os serviços de uma pequena empresa e recebe pedidos de contacto."
+      "aurora": {
+        "title": "Site do Hotel Aurora",
+        "summary": "Conceção e desenvolvimento do site do Hotel Aurora, para apresentar o estabelecimento e os seus serviços online."
       },
-      "exemple-deux": {
-        "title": "Aplicação de gestão de tarefas",
-        "summary": "Uma aplicação web para organizar tarefas em equipa, com contas de utilizador e acompanhamento do progresso."
+      "with-god": {
+        "title": "With God, aplicação para a comunidade cristã",
+        "summary": "Aplicação web e móvel para a comunidade cristã, com mensagens e publicação de intenções de oração, entre outras funcionalidades."
       }
     }
   },
@@ -160,8 +168,8 @@
       "imageAlt": "Pré-visualização do projeto: {title}",
     "technologies": "Tecnologias",
     "descriptions": {
-      "exemple-un": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real.",
-      "exemple-deux": "Descrição detalhada do projeto: a necessidade inicial, a solução entregue e o resultado obtido. Este texto é provisório e será substituído pela apresentação de um projeto real."
+      "aurora": "Concebi e desenvolvi o site do Hotel Aurora para apresentar o estabelecimento aos seus visitantes e lhe dar uma presença profissional online.",
+      "with-god": "With God é uma aplicação destinada à comunidade cristã. Inclui mensagens e publicação de intenções de oração, entre outras funcionalidades. A versão web foi desenvolvida com Node.js, MySQL e React; a versão móvel, com React Native."
     }
   },
     "ContactPage": {
@@ -174,7 +182,7 @@
       "emailPlaceholder": "nome@exemplo.com",
       "country": "País",
       "countryPlaceholder": "Selecione o seu país",
-      "countrySearchPlaceholder": "Pesquisar um país...",
+      "countrySearchPlaceholder": "Pesquisar um país…",
       "countryNoResults": "Nenhum país encontrado.",
       "phone": "Número de telefone",
       "phonePlaceholder": "Ex.: 81 234 5678",
@@ -190,7 +198,8 @@
       "email": "Introduza um endereço de e-mail válido.",
       "country": "Selecione um país válido.",
       "phone": "Introduza um número de telefone válido para este país.",
-      "message": "A sua mensagem deve ter pelo menos 10 caracteres."
+      "message": "A sua mensagem deve ter pelo menos 10 caracteres.",
+      "send": "Não foi possível enviar a mensagem. Tente novamente mais tarde."
     },
     "success": {
       "title": "Mensagem enviada",
@@ -208,11 +217,15 @@
         },
         "apps": {
           "title": "Aplicações web",
-          "text": "Ferramentas por medida: contas de utilizador, painéis de controlo, gestão de dados, adaptadas às suas necessidades."
+          "text": "Aplicações de gestão para dispositivos móveis, computadores ou web, desenvolvidas com cuidado e de acordo com padrões profissionais."
         },
         "care": {
           "title": "Evolução e manutenção",
-          "text": "Atualizações, correções e novas funcionalidades, para que o seu site se mantenha fiável e continue a crescer."
+          "text": "Atualizações, correções e novas funcionalidades, para que a sua solução se mantenha fiável e continue a crescer."
+        },
+        "databases": {
+          "title": "Bases de dados",
+          "text": "Conceção e criação de bases de dados SQL com os principais sistemas de gestão, incluindo MySQL e PostgreSQL."
         }
       }
     },
@@ -228,23 +241,23 @@
   },
     "SkillsProcess": {
     "title": "A minha forma de trabalhar",
-    "intro": "Um processo simples, para que saiba sempre em que ponto estamos.",
+    "intro": "Um processo claro, em quatro etapas, para saber sempre em que ponto estamos.",
     "steps": {
       "understand": {
         "title": "Compreender",
-        "text": "Definimos em conjunto a sua necessidade, os seus objetivos e as suas restrições antes de escrever uma única linha de código."
+        "text": "Definimos em conjunto a sua necessidade, os seus objetivos e as suas limitações antes de escrever uma única linha de código. Esta etapa estabelece bases sólidas e evita surpresas."
       },
       "design": {
         "title": "Conceber",
-        "text": "Proponho uma estrutura e uma maqueta claras, que valida antes da realização."
+        "text": "Proponho uma estrutura e uma maqueta claras, que valida antes do início do desenvolvimento. Assim, pode visualizar o resultado antes de ser construído."
       },
       "build": {
         "title": "Realizar",
-        "text": "Desenvolvo por etapas, mostrando regularmente o progresso para ajustarmos ao longo do caminho."
+        "text": "Desenvolvo por etapas sucessivas e apresento regularmente o progresso, para ajustarmos o trabalho ao longo do processo."
       },
       "evolve": {
         "title": "Evoluir",
-        "text": "Publicação, acompanhamento e melhorias: o site continua a crescer com a sua atividade."
+        "text": "Publicação, acompanhamento e melhorias: a sua solução continua a crescer e a adaptar-se à evolução da sua atividade."
       }
     }
   }

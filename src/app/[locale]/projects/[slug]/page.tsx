@@ -62,7 +62,9 @@ export default async function ProjectPage({
               fill
               loading="eager"
               sizes="(min-width: 1152px) 1152px, 100vw"
-              className="object-cover"
+              className={
+                project.imageFit === "contain" ? "object-contain" : "object-cover"
+              }
             />
           </figure>
         </ScrollReveal>
