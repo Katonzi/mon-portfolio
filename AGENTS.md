@@ -14,6 +14,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Ce dépôt contient le portfolio professionnel de Denis Katonzi. Il s'agit d'une application Next.js App Router multilingue, avec les locales `fr`, `en`, `es` et `pt`. Les pages localisées se trouvent sous `src/app/[locale]/`, les textes sous `messages/`, les éléments partagés sous `src/components/`, et les données de présentation sous `src/data/`.
 
+Dépôt GitHub officiel : [Katonzi/mon-portfolio](https://github.com/Katonzi/mon-portfolio).
+
 Technologies principales : Next.js 16, React 19, TypeScript, Tailwind CSS 4 et `next-intl`. Les versions exactes des dépendances sont définies dans `package.json` et `package-lock.json`.
 
 ## Consignes de modification

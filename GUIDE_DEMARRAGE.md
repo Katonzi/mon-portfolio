@@ -6,18 +6,18 @@ Ce guide décrit comment récupérer le projet, installer ses dépendances, conf
 
 - Node.js 20.9 ou une version ultérieure compatible avec Next.js 16.
 - npm, installé avec Node.js.
-- Git pour cloner le dépôt. Il est aussi possible de télécharger une archive ZIP depuis l'hébergeur du dépôt.
+- Git pour cloner le dépôt. Une archive ZIP est également disponible sur la page GitHub du projet.
 
 ## Récupérer le projet
 
-Depuis un terminal, remplacer `<URL_DU_DEPOT>` par l'adresse Git du dépôt :
+Depuis un terminal, cloner le dépôt GitHub officiel :
 
 ```bash
-git clone <URL_DU_DEPOT> mon-portfolio
+git clone https://github.com/Katonzi/mon-portfolio.git
 cd mon-portfolio
 ```
 
-Pour une archive ZIP, la télécharger depuis l'hébergeur, l'extraire, puis ouvrir un terminal dans le dossier qui contient `package.json`.
+Pour télécharger une archive ZIP, utiliser la page [GitHub du projet](https://github.com/Katonzi/mon-portfolio), choisir **Code**, puis **Download ZIP**. Extraire l'archive et ouvrir un terminal dans le dossier qui contient `package.json`.
 
 ## Installer les dépendances
 
