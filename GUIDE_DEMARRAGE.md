@@ -67,6 +67,8 @@ Ouvrir l'adresse affichée dans le terminal, généralement [http://localhost:30
 
 Les pages sont localisées sous `/fr`, `/en`, `/es` et `/pt`. Le formulaire se trouve sous `/fr/contact` pour la version française.
 
+Le pied de page contient les liens vers [GitHub](https://github.com/Katonzi) et [YouTube](https://www.youtube.com/@DenisKatonzi). Les compétences présentées incluent notamment MySQL, PostgreSQL, SQLite, SQL Server et Oracle.
+
 ## Vérifier et compiler
 
 ```bash

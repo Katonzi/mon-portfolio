@@ -16,13 +16,13 @@ type Project = {
 export const projects: Project[] = [
   {
     slug: "aurora",
-    year: 2026,
+    year: 2025,
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: "/images/aurora.jpg",
   },
   {
     slug: "with-god",
-    year: 2025,
+    year: 2026,
     technologies: ["Node.js", "MySQL", "React", "React Native"],
     image: "/images/with-god.png",
     imageFit: "contain",

@@ -22,6 +22,6 @@ export const skillGroups = [
   },
   {
     key: "database",
-    technologies: ["MySQL", "PostgreSQL"],
+    technologies: ["MySQL", "PostgreSQL", "SQLite", "SQL Server", "Oracle"],
   },
 ] as const;

@@ -25,7 +25,31 @@ export default function TechnologyBadge({
               : "motion-safe:group-hover:animate-spin-slow"
           }`}
         >
-          <path d={iconPath} />
+          {name === "Oracle" ? (
+            <>
+              <ellipse
+                cx="12"
+                cy="12"
+                rx="10"
+                ry="6"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+              />
+              <text
+                x="12"
+                y="13.4"
+                fill="currentColor"
+                fontSize="4.2"
+                fontWeight="700"
+                textAnchor="middle"
+              >
+                ORACLE
+              </text>
+            </>
+          ) : (
+            <path d={iconPath} />
+          )}
         </svg>
       )}
       <span className="text-sm font-semibold leading-tight text-ink sm:text-base">

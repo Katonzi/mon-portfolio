@@ -7,6 +7,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 
 const socialIconPaths: Record<string, string> = {
   GitHub: technologyIcons.GitHub,
+  YouTube: technologyIcons.YouTube,
   LinkedIn:
     "M5 8.5a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM3.5 10h3v10h-3zm5.25 0h2.88v1.37h.04c.4-.76 1.38-1.56 2.85-1.56 3.05 0 3.61 2.01 3.61 4.62V20h-3v-4.93c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V20h-3z",
   Facebook:

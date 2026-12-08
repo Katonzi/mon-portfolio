@@ -1,44 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio de Denis Katonzi
 
-## Getting Started
+Site professionnel multilingue réalisé avec Next.js pour présenter mes projets, mes compétences et mon parcours, ainsi que pour recevoir des demandes via un formulaire de contact.
 
-First, run the development server:
+- Dépôt : [github.com/Katonzi/mon-portfolio](https://github.com/Katonzi/mon-portfolio)
+- Langues : français, anglais, espagnol et portugais.
+- Réseaux : [GitHub](https://github.com/Katonzi) et [YouTube](https://www.youtube.com/@DenisKatonzi).
+- Compétences de bases de données : MySQL, PostgreSQL, SQLite, SQL Server et Oracle.
+
+## Technologies
+
+Next.js 16, React 19, TypeScript, Tailwind CSS 4 et `next-intl`. Le formulaire de contact utilise Resend pour l'envoi des e-mails.
+
+## Démarrage rapide
+
+Prérequis : Node.js 20.9 ou version ultérieure et npm.
 
 ```bash
+git clone https://github.com/Katonzi/mon-portfolio.git
+cd mon-portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir ensuite l'adresse indiquée par Next.js, généralement [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Formulaire de contact
 
-## Contact form email
+Créer `.env.local` à partir de `.env.example`, puis définir `API_EMAIL`, `CONTACT_TO_EMAIL` et, si nécessaire, `RESEND_FROM_EMAIL`. Ne jamais committer ni publier les secrets. Pour la production, configurer ces variables dans l'hébergeur et utiliser un domaine d'envoi vérifié dans Resend. Redémarrer le serveur après toute modification locale des variables.
 
-Copy `.env.example` to `.env.local` and set `API_EMAIL` to your Resend API key
-and `CONTACT_TO_EMAIL` to the address that should receive contact messages.
-`RESEND_FROM_EMAIL` defaults to Resend's `onboarding@resend.dev` sender for
-testing; production sending requires a verified sending domain in Resend.
-Restart the development server after changing environment variables.
+## Vérification et production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run check
+npm run lint
+npm run build
+npm start
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pour les instructions détaillées d'installation, de configuration et de déploiement, consulter [GUIDE_DEMARRAGE.md](GUIDE_DEMARRAGE.md).

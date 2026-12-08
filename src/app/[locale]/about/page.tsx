@@ -36,7 +36,7 @@ export default async function AboutPage({
         </ScrollReveal>
 
         <ScrollReveal variant="right" delay={120}>
-          <Portrait alt={s("photoAlt")} />
+          <Portrait alt={s("photoAlt")} src="/images/denis.jpg" />
         </ScrollReveal>
       </div>
 

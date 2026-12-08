@@ -3,7 +3,7 @@
   "IntroScreen": {
     "name": "Denis Katonzi",
     "role": "Creador de soluciones digitales y desarrollador",
-    "description": "Transformo tus ideas en experiencias digitales claras y útiles: sitios web, aplicaciones y herramientas adaptadas a tus necesidades. Desde el concepto hasta la publicación, cada detalle cuenta.",
+    "description": "Creo soluciones digitales útiles: aplicaciones web, móviles y de escritorio adaptadas a sus necesidades. Desde la idea hasta la entrega, cada detalle cuenta.",
     "portraitAlt": "Retrato de Denis Katonzi",
     "computerAlt": "Ordenador con código en pantalla"
   },
@@ -20,13 +20,13 @@
   "LanguageSwitcher": { "label": "Idioma" },
     "Footer": {
     "rights": "Todos los derechos reservados.",
-    "tagline": "Desarrollador web y creador de soluciones digitales a medida.",
+    "tagline": "Desarrollador y creador de soluciones digitales a medida.",
     "navigation": "Navegación",
     "social": "Redes"
   },
   "HomePage": {
-    "title": "Soy desarrollador web y diseño soluciones digitales a medida.",
-    "subtitle": "Sitios web, aplicaciones y herramientas adaptadas a su actividad, de la idea a la publicación.",
+    "title": "Desarrollador y creador de soluciones digitales.",
+    "subtitle": "Creo aplicaciones web, móviles y de escritorio, desde la idea hasta su puesta en marcha.",
     "ctaProjects": "Ver mis proyectos",
     "ctaContact": "Contactar"
   },
@@ -71,14 +71,14 @@
       },
       "database": {
         "title": "Bases de datos",
-        "description": "Diseño y creación de bases de datos SQL con los principales sistemas de gestión, como MySQL y PostgreSQL."
+        "description": "Diseño y creación de bases de datos SQL con MySQL, PostgreSQL, SQLite, SQL Server y Oracle."
       }
     }
   },
   "AboutPage": {
     "title": "Sobre mí",
-    "p0": "Me llamo Denis Katonzi. Apasionado por la informática, soy desarrollador y cuento con conocimientos avanzados de tecnologías web. Mi ambición es dejar huella en el mundo digital creando soluciones innovadoras para el Congo y para el mundo. Actualmente busco oportunidades de colaboración. Mi objetivo: diseñar todo tipo de soluciones digitales en el ámbito del desarrollo de software.",
-    "p1": "Diseño y desarrollo sitios web y aplicaciones a medida, con una atención constante a la claridad, el rendimiento y la facilidad de uso.",
+    "p0": "Me llamo Denis Katonzi. Apasionado por la informática, soy desarrollador y creador de soluciones digitales. Desarrollo aplicaciones web, móviles y de escritorio para responder a necesidades concretas. Aspiro a contribuir a proyectos útiles e innovadores en el Congo y más allá. Estoy abierto a oportunidades de colaboración.",
+    "p1": "Desarrollo aplicaciones para distintas plataformas, prestando especial atención a la claridad, el rendimiento y la facilidad de uso.",
     "p2": "Mi enfoque: entender primero su necesidad, proponer una solución adecuada y construirla para que pueda crecer con su negocio.",
     "p3": "¿Tiene un proyecto en mente? Hablemos.",
     "journey": {
@@ -225,7 +225,7 @@
         },
         "databases": {
           "title": "Bases de datos",
-          "text": "Diseño y creación de bases de datos SQL con los principales sistemas de gestión, como MySQL y PostgreSQL."
+          "text": "Diseño y creación de bases de datos SQL con MySQL, PostgreSQL, SQLite, SQL Server y Oracle."
         }
       }
     },

@@ -36,6 +36,12 @@ L'intégration a été configurée et l'utilisateur a indiqué que l'envoi fonct
 
 Le fichier `desc.txt` présent dans l'espace de travail est à côté du dépôt, et non dans celui-ci. `.gitignore` contient également une règle `desc.txt` pour ignorer toute copie de ce nom ajoutée au dépôt. Cette règle ne permet pas à un dépôt d'ignorer un fichier situé en dehors de sa racine.
 
+## Réseaux sociaux et compétences
+
+Les liens du pied de page sont définis dans `src/data/social.ts`. Le composant `src/components/Footer.tsx` affiche uniquement les liens renseignés et requiert une icône dans `socialIconPaths` pour chaque réseau. GitHub pointe vers `https://github.com/Katonzi` et YouTube vers `https://www.youtube.com/@DenisKatonzi`.
+
+Les technologies présentées sont définies dans `src/data/skills.ts`. Chaque nom doit correspondre exactement à une entrée de `src/data/icons.ts`, qui fournit son pictogramme local. Les compétences de bases de données comprennent MySQL, PostgreSQL, SQLite, SQL Server et Oracle. Les descriptions associées sont dans les quatre fichiers `messages/*.json`. Après tout ajout, lancer `npm run check` pour vérifier la présence des traductions et des icônes.
+
 ## Commandes du projet
 
 - `npm run dev` : serveur local de développement.
