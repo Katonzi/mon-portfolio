@@ -189,9 +189,14 @@
       "message": "Mensaje",
       "messagePlaceholder": "Cuénteme brevemente su proyecto..."
     },
-    "form": {
+       "form": {
       "send": "Enviar mensaje",
-      "sending": "Enviando…"
+      "sending": "Enviando…",
+      "review": "Revisar mensaje",
+      "edit": "Editar",
+      "previewTitle": "Resumen de tu mensaje",
+      "previewSubtitle": "Revisa los datos a continuación antes de enviarlo.",
+      "confirmLabel": "Confirmo que estos datos son correctos y autorizo el envío de este mensaje."
     },
     "errors": {
       "name": "Indique su nombre.",

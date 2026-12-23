@@ -189,9 +189,14 @@
       "message": "Message",
       "messagePlaceholder": "Tell me about your project..."
     },
-    "form": {
+        "form": {
       "send": "Send message",
-      "sending": "Sending…"
+      "sending": "Sending…",
+      "review": "Review message",
+      "edit": "Edit",
+      "previewTitle": "Message summary",
+      "previewSubtitle": "Please review your details before sending.",
+      "confirmLabel": "I confirm that these details are accurate and authorize sending this message."
     },
     "errors": {
       "name": "Please enter your name.",

@@ -189,9 +189,14 @@
       "message": "Message",
       "messagePlaceholder": "Décrivez votre projet en quelques mots…"
     },
-    "form": {
+        "form": {
       "send": "Envoyer le message",
-      "sending": "Envoi en cours…"
+      "sending": "Envoi en cours…",
+      "review": "Vérifier le message",
+      "edit": "Modifier",
+      "previewTitle": "Résumé de votre message",
+      "previewSubtitle": "Vérifiez les informations ci-dessous avant l'envoi définitif.",
+      "confirmLabel": "Je confirme que ces informations sont exactes et j'autorise l'envoi de ce message."
     },
     "errors": {
       "name": "Veuillez indiquer votre nom.",

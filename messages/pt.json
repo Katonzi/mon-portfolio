@@ -191,7 +191,12 @@
     },
     "form": {
       "send": "Enviar mensagem",
-      "sending": "A enviar…"
+      "sending": "A enviar…",
+      "review": "Rever mensagem",
+      "edit": "Editar",
+      "previewTitle": "Resumo da sua mensagem",
+      "previewSubtitle": "Verifique os dados abaixo antes de enviar.",
+      "confirmLabel": "Confirmo que estes dados estão corretos e autorizo o envio desta mensagem."
     },
     "errors": {
       "name": "Indique o seu nome.",
