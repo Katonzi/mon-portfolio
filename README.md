@@ -73,33 +73,33 @@ npm run dev
 # 1. Vérifier les versions installées
 node -v; npm -v; git -v
 
-# 2. Créer le projet
+### 2. Créer le projet
 npx create-next-app@latest mon-projet-nextjs `
   --ts --tailwind --eslint --app --src-dir --import-alias "@/*"
 
-# 3. Aller dans le dossier et préparer l'environnement local
+### 3. Aller dans le dossier et préparer l'environnement local
 Set-Location mon-projet-nextjs
 if (Test-Path .env.example) { Copy-Item .env.example .env.local }
 
-# 4. Vérifier et démarrer le serveur de développement
+### 4. Vérifier et démarrer le serveur de développement
 npm run lint
 npm run dev
 
 
-### MACOS (Terminal / Zsh)
+# MACOS (Terminal / Zsh)
 
-# 1. Vérifier les versions installées (optionnel : Homebrew pour Node.js)
+### 1. Vérifier les versions installées (optionnel : Homebrew pour Node.js)
 brew list node >/dev/null 2>&1 || brew install node
 node -v && npm -v && git -v
 
-# 2. Créer le projet
+### 2. Créer le projet
 npx create-next-app@latest mon-projet-nextjs \
   --ts --tailwind --eslint --app --src-dir --import-alias "@/*"
 
-# 3. Aller dans le dossier et préparer l'environnement local
+### 3. Aller dans le dossier et préparer l'environnement local
 cd mon-projet-nextjs
 [ -f .env.example ] && cp .env.example .env.local
 
-# 4. Vérifier et démarrer le serveur de développement
+### 4. Vérifier et démarrer le serveur de développement
 npm run lint
 npm run dev
